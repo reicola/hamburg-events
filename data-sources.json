@@ -14,7 +14,8 @@
   "ort": "Hamburg",
   "url": "https://www.eventim.de/city/hamburg-7/",
   "tier": "A",
-  "last": "2026-11-26"
+  "last": "2026-11-30",
+  "note": "Lauf 30.11.2026: Hauptseite für WebFetch nicht freigegeben, Ersatz https://www.eventim.de/city/hamburg-7/konzerte-1/jazz-blues-4/"
  },
  {
   "id": "reservix",
@@ -39,7 +40,9 @@
   "type": "Aggregator",
   "ort": "Hamburg",
   "url": "https://www.hamburg.de/kultur/veranstaltungen",
-  "tier": "A"
+  "tier": "A",
+  "last": "2026-11-30",
+  "note": "Lauf 30.11.2026: Hauptseite für WebFetch nicht freigegeben, Ersatz https://www.hamburg.de/kultur/festival"
  },
  {
   "id": "mvp",
@@ -48,7 +51,7 @@
   "ort": "Hamburg",
   "url": "https://www.mvp.de/hamburg/veranstaltungen/konzerte/",
   "tier": "A",
-  "last": "2026-11-26"
+  "last": "2026-11-30"
  },
  {
   "id": "rausgegangen",
@@ -74,7 +77,8 @@
   "ort": "HafenCity",
   "url": "https://www.elbphilharmonie.de/de/programm/",
   "tier": "A",
-  "last": "2026-11-26"
+  "last": "2026-11-30",
+  "note": "Lauf 30.11.2026: Hauptseite für WebFetch nicht freigegeben, Ersatz https://www.elbphilharmonie.de/en/whats-on/17-12-2026/OR"
  },
  {
   "id": "laeiszhalle",
@@ -83,7 +87,8 @@
   "ort": "Neustadt",
   "url": "https://www.elbphilharmonie.de/de/programm/?venue=laeiszhalle",
   "tier": "A",
-  "last": "2026-11-26"
+  "last": "2026-11-30",
+  "note": "Lauf 30.11.2026: Hauptseite für WebFetch nicht freigegeben, Ersatz https://www.elbphilharmonie.de/en/whats-on/LHGS"
  },
  {
   "id": "barclays",
@@ -92,8 +97,8 @@
   "ort": "Bahrenfeld",
   "url": "https://www.barclays-arena.de/events",
   "tier": "A",
-  "last": "2026-11-26",
-  "note": "Komplettliste als PDF: https://www.barclays-arena.de/events-tickets/pdf/"
+  "last": "2026-11-30",
+  "note": "Lauf 30.11.2026: Hauptseite für WebFetch nicht freigegeben, Ersatz https://app.songkick.com/venues/3025064-barclays-arena/calendar"
  },
  {
   "id": "sporthalle",
@@ -102,8 +107,8 @@
   "ort": "Winterhude",
   "url": "https://ssl.webpack.de/termine.sporthallehamburg.de/pr/clipper.php",
   "tier": "A",
-  "note": "clipper.php per robots gesperrt; Ersatz: https://www.songkick.com/venues/508211-hamburg-sporthalle",
-  "last": "2026-11-26"
+  "note": "Lauf 30.11.2026: Hauptseite für WebFetch nicht freigegeben, Ersatz https://songkick.com/venues/508211-hamburg-sporthalle/calendar",
+  "last": "2026-11-30"
  },
  {
   "id": "inselpark",
@@ -112,8 +117,8 @@
   "ort": "Wilhelmsburg",
   "url": "https://www.inselpark-arena.de",
   "tier": "A",
-  "last": "2026-11-26",
-  "note": "Website per WebFetch nicht lesbar; Ersatz: Songkick-Venuekalender"
+  "last": "2026-11-30",
+  "note": "Lauf 30.11.2026: Hauptseite für WebFetch nicht freigegeben, Ersatz https://songkick.com/venues/4558923-inselpark-arena/calendar"
  },
  {
   "id": "volkspark",
@@ -122,7 +127,8 @@
   "ort": "Bahrenfeld",
   "url": "https://www.songkick.com/venues/93566-volksparkstadion/calendar",
   "tier": "A",
-  "last": "2026-11-26"
+  "last": "2026-11-30",
+  "note": "Lauf 30.11.2026: Hauptseite für WebFetch nicht freigegeben, Ersatz https://www.songkick.com/venues/93566-volksparkstadion"
  },
  {
   "id": "stadtpark",
@@ -131,7 +137,8 @@
   "ort": "Winterhude",
   "url": "https://stadtparkopenair.de/",
   "tier": "A",
-  "last": "2026-11-26"
+  "last": "2026-11-30",
+  "note": "Lauf 30.11.2026: Hauptseite für WebFetch nicht freigegeben, Ersatz https://www.stadtparkopenair.de/"
  },
  {
   "id": "trabrennbahn",
@@ -139,16 +146,19 @@
   "type": "Open Air",
   "ort": "Bahrenfeld",
   "url": "https://www.trabrennbahn-bahrenfeld.de",
-  "tier": "B"
+  "tier": "B",
+  "last": "2026-11-30",
+  "note": "Lauf 30.11.2026: Hauptseite für WebFetch nicht freigegeben, Ersatz https://www.songkick.com/venues/45343-trabrennbahn-bahrenfeld"
  },
  {
   "id": "cch",
   "name": "CCH – Congress Center Hamburg",
   "type": "Kongress",
   "ort": "St. Pauli",
-  "url": "https://www.cch.de/whats-on/events",
+  "url": "https://www.cch.de/en/whats-on/cch-event-calendar",
   "tier": "A",
-  "last": "2026-11-26"
+  "last": "2026-11-30",
+  "note": "Lauf 30.11.2026: Hauptseite für WebFetch nicht freigegeben, Ersatz https://www.cch.de/en/whats-on/cch-event-calendar"
  },
  {
   "id": "georg-elser",
@@ -157,7 +167,8 @@
   "ort": "Barmbek",
   "url": "https://www.songkick.com/venues/4427348-georg-elser-halle/calendar",
   "tier": "A",
-  "last": "2026-11-26"
+  "last": "2026-11-30",
+  "note": "Lauf 30.11.2026: Hauptseite für WebFetch nicht freigegeben, Ersatz https://songkick.com/venues/4427348-georg-elser-halle/calendar"
  },
  {
   "id": "docks",
@@ -166,7 +177,8 @@
   "ort": "St. Pauli",
   "url": "https://www.songkick.com/venues/29587-docks-hamburg/calendar",
   "tier": "A",
-  "last": "2026-11-26"
+  "last": "2026-11-30",
+  "note": "Lauf 30.11.2026: Hauptseite für WebFetch nicht freigegeben, Ersatz https://songkick.com/venues/29587-docks-hamburg/calendar"
  },
  {
   "id": "grossefreiheit",
@@ -175,7 +187,8 @@
   "ort": "St. Pauli",
   "url": "https://grossefreiheit36.de/events",
   "tier": "A",
-  "last": "2026-11-26"
+  "last": "2026-11-30",
+  "note": "Lauf 30.11.2026: Hauptseite für WebFetch nicht freigegeben, Ersatz https://detour.songkick.com/venues/29543-grosse-freiheit-36/calendar"
  },
  {
   "id": "markthalle",
@@ -184,7 +197,8 @@
   "ort": "Altstadt",
   "url": "https://markthalle-hamburg.de/konzerte/",
   "tier": "A",
-  "last": "2026-11-26"
+  "last": "2026-11-30",
+  "note": "Lauf 30.11.2026: Hauptseite für WebFetch nicht freigegeben, Ersatz https://www.songkick.com/venues/32244-markthalle/calendar"
  },
  {
   "id": "fabrik",
@@ -193,7 +207,8 @@
   "ort": "Ottensen",
   "url": "https://fabrik.de/programm",
   "tier": "A",
-  "last": "2026-11-26"
+  "last": "2026-11-30",
+  "note": "Lauf 30.11.2026: Hauptseite für WebFetch nicht freigegeben, Ersatz https://beta.songkick.com/venues/45488-fabrik/calendar"
  },
  {
   "id": "knust",
@@ -202,7 +217,8 @@
   "ort": "St. Pauli",
   "url": "https://knusthamburg.de/programm/",
   "tier": "A",
-  "last": "2026-11-26"
+  "last": "2026-11-30",
+  "note": "Lauf 30.11.2026: Hauptseite für WebFetch nicht freigegeben, Ersatz https://songkick.com/venues/32860-knust/calendar"
  },
  {
   "id": "gruenspan",
@@ -211,8 +227,8 @@
   "ort": "St. Pauli",
   "url": "https://www.gruenspan.de/konzerte/",
   "tier": "A",
-  "last": "2026-11-26",
-  "note": "»Weitere anzeigen« ohne URL; ab 2027 ergänzend https://app.songkick.com/venues/43795-gruenspan/calendar; Konzerte derzeit Lagerstraße 11, Halle D"
+  "last": "2026-11-30",
+  "note": "Lauf 30.11.2026: Hauptseite für WebFetch nicht freigegeben, Ersatz https://app.songkick.com/venues/43795-gruenspan/calendar"
  },
  {
   "id": "mojo",
@@ -221,7 +237,8 @@
   "ort": "St. Pauli",
   "url": "https://www.mojo.de/programme/",
   "tier": "A",
-  "last": "2026-11-26"
+  "last": "2026-11-30",
+  "note": "Lauf 30.11.2026: Hauptseite für WebFetch nicht freigegeben, Ersatz https://www.songkick.com/venues/47525-mojo-club/calendar"
  },
  {
   "id": "uebel",
@@ -230,7 +247,8 @@
   "ort": "St. Pauli",
   "url": "https://www.uebelundgefaehrlich.com",
   "tier": "A",
-  "last": "2026-11-26"
+  "last": "2026-11-30",
+  "note": "Lauf 30.11.2026: Hauptseite für WebFetch nicht freigegeben, Ersatz https://songkick.com/venues/73643-uebel-and-gefahrlich/calendar"
  },
  {
   "id": "molotow",
@@ -239,7 +257,8 @@
   "ort": "St. Pauli",
   "url": "https://www.molotowclub.com/programm/programm.php",
   "tier": "A",
-  "last": "2026-11-26"
+  "last": "2026-11-30",
+  "note": "Lauf 30.11.2026: Hauptseite für WebFetch nicht freigegeben, Ersatz https://songkick.com/venues/53534-molotow/calendar"
  },
  {
   "id": "logo",
@@ -248,7 +267,8 @@
   "ort": "Rotherbaum",
   "url": "https://www.logohamburg.de/programm/",
   "tier": "A",
-  "last": "2026-11-26"
+  "last": "2026-11-30",
+  "note": "Lauf 30.11.2026: Hauptseite für WebFetch nicht freigegeben, Ersatz https://www.songkick.com/venues/1406653-logo/calendar"
  },
  {
   "id": "bahnhofpauli",
@@ -257,7 +277,7 @@
   "ort": "St. Pauli",
   "url": "https://www.songkick.com/venues/3163919-bahnhof-pauli/calendar",
   "tier": "A",
-  "last": "2026-11-26"
+  "last": "2026-11-30"
  },
  {
   "id": "nochtspeicher",
@@ -266,7 +286,8 @@
   "ort": "St. Pauli",
   "url": "https://nochtspeicher.de/ (Seiten ?start=20,40,60,80,100)",
   "tier": "A",
-  "last": "2026-11-26"
+  "last": "2026-11-30",
+  "note": "Lauf 30.11.2026: Hauptseite für WebFetch nicht freigegeben, Ersatz https://songkick.com/venues/2333919-nochtspeicher/calendar"
  },
  {
   "id": "hafenklang",
@@ -275,7 +296,8 @@
   "ort": "Altona",
   "url": "https://www.songkick.com/venues/93248-hafenklang/calendar",
   "tier": "A",
-  "last": "2026-11-26"
+  "last": "2026-11-30",
+  "note": "Lauf 30.11.2026: Hauptseite für WebFetch nicht freigegeben, Ersatz https://songkick.com/venues/93248-hafenklang/calendar"
  },
  {
   "id": "indra",
@@ -284,7 +306,8 @@
   "ort": "St. Pauli",
   "url": "https://www.songkick.com/venues/587811-indra/calendar",
   "tier": "A",
-  "last": "2026-11-26"
+  "last": "2026-11-30",
+  "note": "Lauf 30.11.2026: Hauptseite für WebFetch nicht freigegeben, Ersatz https://songkick.com/fr/venues/587811-indra"
  },
  {
   "id": "kent",
@@ -293,8 +316,8 @@
   "ort": "St. Pauli",
   "url": "https://www.songkick.com/venues/4433174-kent-club/calendar",
   "tier": "A",
-  "last": "2026-11-26",
-  "note": "zusätzlich venues/4648520 (nur 2 Termine)"
+  "last": "2026-11-30",
+  "note": "Lauf 30.11.2026: Hauptseite für WebFetch nicht freigegeben, Ersatz https://www.songkick.com/venues/4433174-kent-club/calendar + https://www.songkick.com/venues/4648520-kent-club-hamburg"
  },
  {
   "id": "betty",
@@ -303,7 +326,8 @@
   "ort": "St. Pauli",
   "url": "https://www.songkick.com/venues/4611889-betty/calendar",
   "tier": "A",
-  "last": "2026-11-26"
+  "last": "2026-11-30",
+  "note": "Lauf 30.11.2026: Hauptseite für WebFetch nicht freigegeben, Ersatz https://songkick.com/venues/4611889-betty/calendar"
  },
  {
   "id": "kulturkirche",
@@ -312,7 +336,8 @@
   "ort": "Altona",
   "url": "https://www.songkick.com/venues/515941-kulturkirche-altona/calendar",
   "tier": "A",
-  "last": "2026-11-26"
+  "last": "2026-11-30",
+  "note": "Lauf 30.11.2026: Hauptseite für WebFetch nicht freigegeben, Ersatz https://app.songkick.com/venues/515941-kulturkirche-altona"
  },
  {
   "id": "michel",
@@ -321,7 +346,8 @@
   "ort": "Neustadt",
   "url": "https://st-michaelis.de/musik/karten-web-shop-konzerte/",
   "tier": "A",
-  "last": "2026-11-26"
+  "last": "2026-11-30",
+  "note": "Lauf 30.11.2026: Hauptseite für WebFetch nicht freigegeben, Ersatz https://www.st-michaelis.de/fileadmin/content/michel-musik/PDF/Flyer_Musik_im_Michel_2._Halbjahr.pdf"
  },
  {
   "id": "resonanzraum",
@@ -330,16 +356,18 @@
   "ort": "St. Pauli",
   "url": "https://www.resonanzraum.net",
   "tier": "B",
-  "last": "2026-11-26"
+  "last": "2026-11-30",
+  "note": "Lauf 30.11.2026: Hauptseite für WebFetch nicht freigegeben, Ersatz https://www.hamburg-tourism.de/sehen-erleben/kultur-musik/spielstaetten/resonanzraum"
  },
  {
   "id": "staatsoper",
   "name": "Staatsoper / Hamburg Ballett",
   "type": "Oper",
   "ort": "Neustadt",
-  "url": "https://www.die-hamburgische-staatsoper.de/de/kalender/oper",
+  "url": "https://www.die-hamburgische-staatsoper.de/de/kalender",
   "tier": "A",
-  "last": "2026-11-26"
+  "last": "2026-11-30",
+  "note": "Lauf 30.11.2026: Hauptseite für WebFetch nicht freigegeben, Ersatz https://www.die-hamburgische-staatsoper.de/de/kalender"
  },
  {
   "id": "schauspielhaus",
@@ -348,7 +376,8 @@
   "ort": "St. Georg",
   "url": "https://schauspielhaus.de/spielplan?schedule%5B0%5D=month%3AJJJJ-MM",
   "tier": "A",
-  "last": "2026-11-26"
+  "last": "2026-11-30",
+  "note": "Lauf 30.11.2026: Hauptseite für WebFetch nicht freigegeben, Ersatz https://schauspielhaus.de/spielplan?schedule%5B0%5D=month%3A2026-11 bis 2027-12"
  },
  {
   "id": "thalia",
@@ -357,8 +386,8 @@
   "ort": "Altstadt",
   "url": "https://www.thalia-theater.de/de/termine",
   "tier": "A",
-  "last": "2026-11-26",
-  "note": "Termine-Seite nur 3 Tage; Stückseiten aus https://www.thalia-theater.de/sitemap-events.xml"
+  "last": "2026-11-30",
+  "note": "Lauf 30.11.2026: Hauptseite für WebFetch nicht freigegeben, Ersatz https://www.thalia-theater.de/en/whats-on/<stück>/<id>"
  },
  {
   "id": "kampnagel",
@@ -367,7 +396,7 @@
   "ort": "Winterhude",
   "url": "https://kampnagel.de/kalender",
   "tier": "A",
-  "last": "2026-11-26"
+  "last": "2026-11-30"
  },
  {
   "id": "stpaulitheater",
@@ -376,8 +405,8 @@
   "ort": "St. Pauli",
   "url": "https://www.st-pauli-theater.de/spielplan/",
   "tier": "A",
-  "last": "2026-11-26",
-  "note": "/spielplan/ nur JS; Kategorieseiten /event-type/theater, /konzert, /comedy nutzen"
+  "last": "2026-11-30",
+  "note": "Lauf 30.11.2026: Hauptseite für WebFetch nicht freigegeben, Ersatz https://www.st-pauli-theater.de/options/startseite/"
  },
  {
   "id": "ernstdeutsch",
@@ -386,7 +415,8 @@
   "ort": "Uhlenhorst",
   "url": "https://www.ernst-deutsch-theater.de/spielplan",
   "tier": "A",
-  "last": "2026-11-26"
+  "last": "2026-11-30",
+  "note": "Lauf 30.11.2026: Hauptseite für WebFetch nicht freigegeben, Ersatz https://www.ernst-deutsch-theater.de/programm"
  },
  {
   "id": "schmidt",
@@ -395,8 +425,8 @@
   "ort": "St. Pauli",
   "url": "https://www.tivoli.de/programm-tickets/spielplan",
   "tier": "A",
-  "last": "2026-11-26",
-  "note": "Spielplan nur JS; Übersicht »alle Veranstaltungen« + Detailseiten tivoli.de/programm-tickets/<slug>"
+  "last": "2026-11-30",
+  "note": "Lauf 30.11.2026: Hauptseite für WebFetch nicht freigegeben, Ersatz https://www.tivoli.de/programm-tickets/alle-veranstaltungen"
  },
  {
   "id": "almahoppe",
@@ -405,7 +435,8 @@
   "ort": "Eppendorf",
   "url": "https://www.almahoppe.de/spielplan/",
   "tier": "A",
-  "last": "2026-11-26"
+  "last": "2026-11-30",
+  "note": "Lauf 30.11.2026: Hauptseite für WebFetch nicht freigegeben, Ersatz https://www.almahoppe.de/Spielplan"
  },
  {
   "id": "polittbuero",
@@ -413,7 +444,8 @@
   "type": "Kabarett",
   "ort": "St. Georg",
   "url": "https://www.polittbuero.de",
-  "tier": "B"
+  "tier": "B",
+  "note": "Website nicht lesbar; Steindamm 45 laut mvp.de/Songkick heute Centralkomitee – vermutlich kein eigenes Programm mehr"
  },
  {
   "id": "laeiszkammermusik",
@@ -430,7 +462,8 @@
   "ort": "St. Georg",
   "url": "https://www.hamburger-kunsthalle.de/de/ausstellungen",
   "tier": "A",
-  "last": "2026-11-26"
+  "last": "2026-11-30",
+  "note": "Lauf 30.11.2026: Hauptseite für WebFetch nicht freigegeben, Ersatz https://www.hamburger-kunsthalle.de/de/unsere-ausstellungen"
  },
  {
   "id": "deichtorhallen",
@@ -439,7 +472,8 @@
   "ort": "Altstadt",
   "url": "https://www.deichtorhallen.de/ausstellungen",
   "tier": "A",
-  "last": "2026-11-26"
+  "last": "2026-11-30",
+  "note": "Lauf 30.11.2026: Hauptseite für WebFetch nicht freigegeben, Ersatz https://www.deichtorhallen.de/de/ausstellungen/"
  },
  {
   "id": "bucerius",
@@ -448,7 +482,8 @@
   "ort": "Altstadt",
   "url": "https://www.buceriuskunstforum.de",
   "tier": "A",
-  "last": "2026-11-26"
+  "last": "2026-11-30",
+  "note": "Lauf 30.11.2026: Hauptseite für WebFetch nicht freigegeben, Ersatz https://www.buceriuskunstforum.de/ausstellungen"
  },
  {
   "id": "mkg",
@@ -457,7 +492,8 @@
   "ort": "St. Georg",
   "url": "https://www.mkg-hamburg.de/ausstellungen",
   "tier": "A",
-  "last": "2026-11-26"
+  "last": "2026-11-30",
+  "note": "Lauf 30.11.2026: Hauptseite für WebFetch nicht freigegeben, Ersatz https://www.mkg-hamburg.de/de/ausstellungen/aktuell.html"
  },
  {
   "id": "kunstverein",
@@ -466,7 +502,8 @@
   "ort": "Altstadt",
   "url": "https://www.kunstverein.de",
   "tier": "A",
-  "last": "2026-11-26"
+  "last": "2026-11-30",
+  "note": "Lauf 30.11.2026: Hauptseite für WebFetch nicht freigegeben, Ersatz https://www.e-flux.com/announcements/6788357/karen-kilimnik"
  },
  {
   "id": "kunsthaus",
@@ -475,7 +512,8 @@
   "ort": "Altstadt",
   "url": "https://www.kunsthaushamburg.de/",
   "tier": "A",
-  "last": "2026-11-26"
+  "last": "2026-11-30",
+  "note": "Lauf 30.11.2026: Hauptseite für WebFetch nicht freigegeben, Ersatz https://kunsthaushamburg.de/ausstellungen/"
  },
  {
   "id": "barlach",
@@ -484,7 +522,8 @@
   "ort": "Othmarschen",
   "url": "https://www.barlach-haus.de",
   "tier": "A",
-  "last": "2026-11-26"
+  "last": "2026-11-30",
+  "note": "Lauf 30.11.2026: Hauptseite für WebFetch nicht freigegeben, Ersatz https://www.barlach-haus.de/ausstellungen/"
  },
  {
   "id": "falckenberg",
@@ -493,7 +532,8 @@
   "ort": "Harburg",
   "url": "https://www.deichtorhallen.de",
   "tier": "B",
-  "last": "2026-11-26"
+  "last": "2026-11-30",
+  "note": "Lauf 30.11.2026: Hauptseite für WebFetch nicht freigegeben, Ersatz https://www.deichtorhallen.de/de/ausstellungen/"
  },
  {
   "id": "marks",
@@ -502,7 +542,8 @@
   "ort": "Rotherbaum",
   "url": "https://markk-hamburg.de",
   "tier": "B",
-  "last": "2026-11-26"
+  "last": "2026-11-30",
+  "note": "Lauf 30.11.2026: Hauptseite für WebFetch nicht freigegeben, Ersatz https://markk-hamburg.de/ausstellungen/"
  },
  {
   "id": "shmh",
@@ -511,8 +552,8 @@
   "ort": "Hamburg",
   "url": "https://www.shmh.de",
   "tier": "B",
-  "note": "ohne Altonaer Museum und Museum der Arbeit",
-  "last": "2026-11-26"
+  "note": "Lauf 30.11.2026: Hauptseite für WebFetch nicht freigegeben, Ersatz https://www.shmh.de/museum-fuer-hamburgische-geschichte/",
+  "last": "2026-11-30"
  },
  {
   "id": "norderstedt-tribuehne",
@@ -521,7 +562,8 @@
   "ort": "Norderstedt",
   "url": "https://www.tribuehne.de/programm",
   "tier": "A",
-  "last": "2026-11-26"
+  "last": "2026-11-30",
+  "note": "Lauf 30.11.2026: Hauptseite für WebFetch nicht freigegeben, Ersatz https://www.mvp.de/norderstedt/veranstaltungen/"
  },
  {
   "id": "wedel",
@@ -530,7 +572,8 @@
   "ort": "Wedel",
   "url": "https://www.batavia-wedel.de/programm/",
   "tier": "A",
-  "last": "2026-11-26"
+  "last": "2026-11-26",
+  "note": "Lauf 30.11.2026: Hauptseite für WebFetch nicht freigegeben, Ersatz https://www.holstein-tourismus.de/en/our-region/detail-page/detail/batavia-theater-ship.html"
  },
  {
   "id": "reinbek",
@@ -539,7 +582,8 @@
   "ort": "Reinbek",
   "url": "https://www.schloss-reinbek.de/de/kulturprogramm/veranstaltungskalender/",
   "tier": "A",
-  "last": "2026-11-26"
+  "last": "2026-11-30",
+  "note": "Lauf 30.11.2026: Hauptseite für WebFetch nicht freigegeben, Ersatz https://www.hamburg-tourism.de/sehen-erleben/veranstaltungen/veranstaltungsorte/schloss-reinbek/"
  },
  {
   "id": "stade",
@@ -548,7 +592,8 @@
   "ort": "Stade",
   "url": "https://www.stadeum.de/veranstaltungen",
   "tier": "A",
-  "last": "2026-11-26"
+  "last": "2026-11-30",
+  "note": "Lauf 30.11.2026: Hauptseite für WebFetch nicht freigegeben, Ersatz https://www.hamburg-tourism.de/sehen-erleben/veranstaltungen/veranstaltungsorte/stadeum"
  },
  {
   "id": "seevetal",
@@ -557,7 +602,8 @@
   "ort": "Seevetal",
   "url": "https://www.burg-seevetal.de/portal/aseiten/veranstaltungen-1000-10.html",
   "tier": "A",
-  "last": "2026-11-26"
+  "last": "2026-11-30",
+  "note": "Lauf 30.11.2026: Hauptseite für WebFetch nicht freigegeben, Ersatz https://hamburg-tourism.de/sehen-erleben/veranstaltungen/veranstaltungsorte/burg-seevetal/"
  },
  {
   "id": "ewerk",
@@ -566,7 +612,8 @@
   "ort": "Köln",
   "url": "https://www.e-werk-cologne.com/programm/",
   "tier": "A",
-  "last": "2026-11-26"
+  "last": "2026-11-30",
+  "note": "Lauf 30.11.2026: Hauptseite für WebFetch nicht freigegeben, Ersatz https://www.koeln.de/veranstaltungsort/e-werk-koeln/"
  },
  {
   "id": "palladium",
@@ -575,7 +622,8 @@
   "ort": "Köln",
   "url": "https://www.palladium-koeln.de/programm/",
   "tier": "A",
-  "last": "2026-11-26"
+  "last": "2026-11-30",
+  "note": "Lauf 30.11.2026: Hauptseite für WebFetch nicht freigegeben, Ersatz https://www.koeln.de/veranstaltungsort/palladium-koeln/"
  },
  {
   "id": "gloria",
@@ -584,7 +632,8 @@
   "ort": "Köln",
   "url": "https://gloria.koeln/programm",
   "tier": "A",
-  "last": "2026-11-26"
+  "last": "2026-11-30",
+  "note": "Lauf 30.11.2026: Hauptseite für WebFetch nicht freigegeben, Ersatz https://www.koeln.de/veranstaltungsort/gloria/"
  },
  {
   "id": "columbiahalle",
@@ -593,7 +642,8 @@
   "ort": "Berlin",
   "url": "https://columbiahalle.berlin/veranstaltungen.html",
   "tier": "A",
-  "last": "2026-11-26"
+  "last": "2026-11-30",
+  "note": "Lauf 30.11.2026: Hauptseite für WebFetch nicht freigegeben, Ersatz https://songkick.com/venues/29623-columbiahalle/calendar"
  },
  {
   "id": "astra",
@@ -602,7 +652,8 @@
   "ort": "Berlin",
   "url": "https://www.astra-berlin.de",
   "tier": "A",
-  "last": "2026-11-26"
+  "last": "2026-11-30",
+  "note": "Lauf 30.11.2026: Hauptseite für WebFetch nicht freigegeben, Ersatz https://songkick.com/venues/449366-astra-kulturhaus/calendar"
  },
  {
   "id": "festsaal",
@@ -611,8 +662,8 @@
   "ort": "Berlin",
   "url": "https://www.festsaal-kreuzberg.de",
   "tier": "A",
-  "last": "2026-11-26",
-  "note": "Website ohne lesbare Termine; Ersatz: https://www.songkick.com/venues/79681-festsaal-kreuzberg/calendar"
+  "last": "2026-11-30",
+  "note": "Lauf 30.11.2026: Hauptseite für WebFetch nicht freigegeben, Ersatz https://www.songkick.com/venues/79681-festsaal-kreuzberg/calendar"
  },
  {
   "id": "lido",
@@ -621,7 +672,8 @@
   "ort": "Berlin",
   "url": "https://www.lido-berlin.de",
   "tier": "A",
-  "last": "2026-11-26"
+  "last": "2026-11-30",
+  "note": "Lauf 30.11.2026: Hauptseite für WebFetch nicht freigegeben, Ersatz https://songkick.com/venues/29991-lido/calendar"
  },
  {
   "id": "so36",
@@ -630,7 +682,8 @@
   "ort": "Berlin",
   "url": "https://www.so36.com",
   "tier": "A",
-  "last": "2026-11-26"
+  "last": "2026-11-30",
+  "note": "Lauf 30.11.2026: Hauptseite für WebFetch nicht freigegeben, Ersatz https://www.songkick.com/venues/45682-so36/calendar"
  },
  {
   "id": "huxleys",
@@ -639,7 +692,8 @@
   "ort": "Berlin",
   "url": "https://huxleysneuewelt.de/events",
   "tier": "A",
-  "last": "2026-11-26"
+  "last": "2026-11-30",
+  "note": "Lauf 30.11.2026: Hauptseite für WebFetch nicht freigegeben, Ersatz https://www.songkick.com/venues/29588-huxleys-neue-welt/calendar"
  },
  {
   "id": "centralkomitee",
@@ -648,8 +702,8 @@
   "ort": "St. Georg",
   "url": "https://tickets.centralkomitee.de/tickets",
   "tier": "A",
-  "last": "2026-11-26",
-  "note": "Ticketshop nur mit JavaScript; Ersatz (nur Musik/Kabarett): Songkick-Venuekalender"
+  "last": "2026-11-30",
+  "note": "Lauf 30.11.2026: Hauptseite für WebFetch nicht freigegeben, Ersatz https://www.songkick.com/venues/4470516-centralkomitee/calendar"
  },
  {
   "id": "kammerspiele",
@@ -658,7 +712,8 @@
   "ort": "Rotherbaum",
   "url": "https://hamburger-kammerspiele.de/karten/",
   "tier": "A",
-  "last": "2026-11-26"
+  "last": "2026-11-30",
+  "note": "Lauf 30.11.2026: Hauptseite für WebFetch nicht freigegeben, Ersatz https://hamburger-kammerspiele.de/programm/"
  },
  {
   "id": "festival-reeperbahn",
@@ -667,7 +722,8 @@
   "ort": "St. Pauli",
   "url": "https://www.reeperbahnfestival.com/",
   "tier": "A",
-  "last": "2026-11-26"
+  "last": "2026-11-30",
+  "note": "Lauf 30.11.2026: Hauptseite für WebFetch nicht freigegeben, Ersatz https://www.hamburg-tourism.de/sehen-erleben/veranstaltungen/veranstaltungskalender/reeperbahn-festival-1"
  },
  {
   "id": "festival-elbjazz",
@@ -676,7 +732,8 @@
   "ort": "Steinwerder",
   "url": "https://www.elbjazz.de/",
   "tier": "A",
-  "last": "2026-11-26"
+  "last": "2026-11-30",
+  "note": "Lauf 30.11.2026: Hauptseite für WebFetch nicht freigegeben, Ersatz https://www.elbjazz.de/en"
  },
  {
   "id": "festival-dockville",
@@ -685,7 +742,8 @@
   "ort": "Wilhelmsburg",
   "url": "https://msdockville.de/",
   "tier": "A",
-  "last": "2026-11-26"
+  "last": "2026-11-30",
+  "note": "Lauf 30.11.2026: Hauptseite für WebFetch nicht freigegeben, Ersatz https://www.hamburg.de/kultur/festival/ms-dockville-382936"
  },
  {
   "id": "festival-harbourfront",
@@ -694,7 +752,8 @@
   "ort": "Hamburg",
   "url": "https://www.harbourfront-hamburg.com/",
   "tier": "A",
-  "last": "2026-11-26"
+  "last": "2026-11-30",
+  "note": "Lauf 30.11.2026: Hauptseite für WebFetch nicht freigegeben, Ersatz https://www.hamburg.de/kultur/festival/harbour-front-literaturfestival-381912"
  },
  {
   "id": "st-katharinen",
@@ -703,7 +762,8 @@
   "ort": "Hamburg",
   "url": "https://www.katharinen-hamburg.de/aktuelles/veranstaltungen/kirchenmusik/",
   "tier": "A",
-  "last": "2026-11-26"
+  "last": "2026-11-26",
+  "note": "Lauf 30.11.2026: Hauptseite für WebFetch nicht freigegeben, Ersatz https://www.mvp.de/hamburg/veranstaltungen/weihnachtliches-orgelkonzert-hauptkirche-st-katharinen-hamburg/"
  },
  {
   "id": "bi-0",
@@ -712,7 +772,8 @@
   "ort": "Bielefeld",
   "url": "https://www.stadthalle-bielefeld.de/fuer-besucher/veranstaltungen",
   "tier": "A",
-  "last": "2026-11-26"
+  "last": "2026-11-30",
+  "note": "Lauf 30.11.2026: Hauptseite für WebFetch nicht freigegeben, Ersatz https://www.mvp.de/bielefeld/veranstaltungen/ ; https://www.songkick.com/venues/48311-stadthalle/calendar"
  },
  {
   "id": "bi-1",
@@ -721,8 +782,8 @@
   "ort": "Bielefeld",
   "url": "https://www.buo-bielefeld.de/rudolf-oetker-halle/kalender",
   "tier": "A",
-  "last": "2026-11-26",
-  "note": "Kalender lädt per Skript nach; Ersatz: https://www.songkick.com/venues/83946-rudolfoetkerhalle/calendar"
+  "last": "2026-11-30",
+  "note": "Lauf 30.11.2026: Hauptseite für WebFetch nicht freigegeben, Ersatz https://songkick.com/venues/83946-rudolfoetkerhalle/calendar ; https://www.mvp.de/bielefeld/veranstaltungen/konzerte/"
  },
  {
   "id": "bi-2",
@@ -731,7 +792,7 @@
   "ort": "Bielefeld",
   "url": "https://www.songkick.com/venues/29661-lokschuppen/calendar",
   "tier": "A",
-  "last": "2026-11-26"
+  "last": "2026-11-30"
  },
  {
   "id": "bi-3",
@@ -740,7 +801,8 @@
   "ort": "Bielefeld",
   "url": "https://www.songkick.com/venues/2011354-forum-bielefeld/calendar",
   "tier": "A",
-  "last": "2026-11-26"
+  "last": "2026-11-30",
+  "note": "Lauf 30.11.2026: Hauptseite für WebFetch nicht freigegeben, Ersatz https://songkick.com/venues/2011354-forum-bielefeld/calendar"
  },
  {
   "id": "bi-4",
@@ -749,7 +811,7 @@
   "ort": "Bielefeld",
   "url": "https://www.songkick.com/venues/198203-bunker-ulmenwall/calendar",
   "tier": "A",
-  "last": "2026-11-26"
+  "last": "2026-11-30"
  },
  {
   "id": "bi-5",
@@ -758,7 +820,7 @@
   "ort": "Bielefeld",
   "url": "https://www.songkick.com/venues/198168-movie/calendar",
   "tier": "A",
-  "last": "2026-11-26"
+  "last": "2026-11-30"
  },
  {
   "id": "bi-6",
@@ -767,7 +829,8 @@
   "ort": "Bielefeld",
   "url": "https://www.songkick.com/venues/1800603-nr-z-p/calendar",
   "tier": "A",
-  "last": "2026-11-26"
+  "last": "2026-11-30",
+  "note": "Lauf 30.11.2026: Hauptseite für WebFetch nicht freigegeben, Ersatz https://app.songkick.com/venues/1800603-nr-z-p"
  },
  {
   "id": "bi-7",
@@ -776,6 +839,7 @@
   "ort": "Bielefeld",
   "url": "https://kunsthalle-bielefeld.de/programm/ausstellungen/",
   "tier": "A",
-  "last": "2026-11-26"
+  "last": "2026-11-30",
+  "note": "Lauf 30.11.2026: Hauptseite für WebFetch nicht freigegeben, Ersatz https://kunsthalle-bielefeld.de/en/exhibitions/"
  }
 ]

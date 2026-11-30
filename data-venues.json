@@ -876,5 +876,91 @@
   "district": "Hammerbrook",
   "group": "",
   "aliases": []
+ },
+ {
+  "name": "Kuppel Hamburg",
+  "ort": "Hamburg",
+  "district": "",
+  "group": "",
+  "aliases": []
+ },
+ {
+  "name": "Studio Alte Post",
+  "ort": "Hamburg",
+  "district": "",
+  "group": "",
+  "aliases": []
+ },
+ {
+  "name": "Schwedische Gustaf-Adolfs-Kirche",
+  "ort": "Hamburg",
+  "district": "",
+  "group": "",
+  "aliases": []
+ },
+ {
+  "name": "Rote Flora",
+  "ort": "Hamburg",
+  "district": "",
+  "group": "",
+  "aliases": []
+ },
+ {
+  "name": "St. Gertrud Kirche",
+  "ort": "Hamburg",
+  "district": "",
+  "group": "",
+  "aliases": []
+ },
+ {
+  "name": "Hamburger Sprechwerk",
+  "ort": "Hamburg",
+  "district": "",
+  "group": "",
+  "aliases": []
+ },
+ {
+  "name": "Abaton Kino",
+  "ort": "Hamburg",
+  "district": "",
+  "group": "",
+  "aliases": []
+ },
+ {
+  "name": "Nica Jazz Club",
+  "ort": "Hamburg",
+  "district": "",
+  "group": "",
+  "aliases": []
+ },
+ {
+  "name": "MS Stubnitz",
+  "ort": "Hamburg",
+  "district": "HafenCity",
+  "group": "",
+  "aliases": [],
+  "address": "Liegeplatz nahe U/S Elbbrücken, Hamburg"
+ },
+ {
+  "name": "Halle424",
+  "ort": "Hamburg",
+  "district": "Oberhafen",
+  "group": "",
+  "aliases": [],
+  "address": "Oberhafen-Quartier, Hamburg"
+ },
+ {
+  "name": "Hauptkirche St. Jacobi",
+  "ort": "Hamburg",
+  "district": "Altstadt",
+  "group": "",
+  "aliases": []
+ },
+ {
+  "name": "Hauptkirche St. Petri",
+  "ort": "Hamburg",
+  "district": "Altstadt",
+  "group": "",
+  "aliases": []
  }
 ]

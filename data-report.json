@@ -1,37 +1,56 @@
 {
- "run": "2026-11-26",
- "note": "Donnerstagslauf mit Voll-Scan von 77 Quellen (u. a. komplette Elbphilharmonie/Laeiszhalle-, Staatsoper- und Barclays-Programme); Abdeckung vom Montag übernommen.",
- "total": 4257,
- "added": 843,
- "changed": 2596,
- "removed": 90,
- "unconfirmed": 294,
- "cancelled": 70,
- "missingTime": 815,
- "timesAdded": 282,
+ "run": "2026-11-30",
+ "note": "Montagslauf: 384 neue Termine, aber viele Quellen nur über Ersatzseiten lesbar, weil WebFetch im unbeaufsichtigten Lauf keine Freigaben erhielt; Abdeckungsstichprobe und Uhrzeiten-Nachtrag nicht möglich.",
+ "total": 4495,
+ "added": 384,
+ "changed": 756,
+ "removed": 146,
+ "unconfirmed": 1404,
+ "cancelled": 71,
+ "missingTime": 971,
+ "timesAdded": 30,
  "sourcesFailed": [
+  "WebFetch-Freigaben im unbeaufsichtigten Lauf nicht erteilt: selbst gebaute Quell-URLs wurden abgelehnt, nur über Suchtreffer erreichbare Seiten lesbar – viele Quellen nur über Ersatzseiten (Songkick, mvp.de, koeln.de, berlin.de)",
   "Ticketmaster (Connector nicht verbunden)",
-  "Centralkomitee (Ticketshop nur mit JavaScript – nur 11 Termine über Songkick, Comedy/Lesungen fehlen)",
-  "Rudolf-Oetker-Halle Bielefeld (Kalender lädt nach – nur bis 14.12. lesbar, Rest über Songkick)",
-  "Polittbüro (Website nicht lesbar, keine Termine gefunden)",
-  "hamburg.de (Serverfehler)",
-  "NDR-Orchester ndr.de (für WebFetch gesperrt)",
-  "Sporthalle Hamburg (Terminseite per robots.txt gesperrt – Ersatz Songkick)",
-  "Inselpark Arena (Website nicht lesbar – Ersatz Songkick)",
-  "Festsaal Kreuzberg (keine Termine lesbar – Ersatz Songkick)",
-  "resonanzraum (Website nicht lesbar – Ersatz hamburg-tourism.de)",
-  "Kunstverein (Website liefert keinen Inhalt – Ersatz e-flux/hamburg-tourism.de)",
-  "Thalia Theater (Terminliste nur 3 Tage – Stückseiten genutzt, evtl. unvollständig)"
+  "Abdeckungsprüfung rausgegangen.de (Seiten liefern ohne JavaScript keine Termine – Abdeckung vom 22.11. übernommen)",
+  "Uhrzeiten-Nachtrag über Detailseiten (alle 150 Abrufe abgelehnt)",
+  "Theaterschiff Batavia Wedel (nicht lesbar, keine Ersatzquelle)",
+  "Polittbüro (nicht lesbar; Adresse inzwischen Centralkomitee)",
+  "Reservix, hamburg-tourism.de-Kalender (nicht lesbar)",
+  "St. Katharinen (Kirchenmusikseite nicht lesbar – nur 4 Termine über mvp.de)",
+  "Centralkomitee (Ticketshop nicht lesbar – nur 14 Termine über Songkick/mvp/Eventim)",
+  "Knust, Logo, Nochtspeicher, Große Freiheit 36, Fabrik, Markthalle, Uebel & Gefährlich, Molotow, Mojo, Grünspan (Venue-Seiten nicht lesbar – Songkick, teils nur Seite 1)",
+  "Barclays Arena (Website nicht lesbar – Songkick nur bis 18.06.2027)",
+  "Elbphilharmonie/Laeiszhalle (kombinierte Filter gesperrt – Kleine Säle und Klassik 07.–16.12. unvollständig)",
+  "Kampnagel (Kalender nur bis 30.01.2027), Literaturhaus (nur bis 25.01.2027), Staatsoper (Spielzeit 27/28 noch nicht veröffentlicht)",
+  "Stadthalle Bielefeld / Rudolf-Oetker-Halle (eigene Seiten nicht erreichbar – mvp.de/Songkick, ohne Uhrzeiten)",
+  "Speckgürtel Stade/Seevetal/Norderstedt/Reinbek nur über mvp.de/hamburg-tourism.de (unvollständig)"
  ],
  "sourcesDropped": [
-  "Centralkomitee (134 → 11 bestätigt)",
-  "Rudolf-Oetker-Halle Bielefeld (70 → 23 bestätigt)"
+  "Gloria (159 → 24 bestätigt)",
+  "Knust (121 → 65 bestätigt)",
+  "Centralkomitee (118 → 3 bestätigt)",
+  "Logo (103 → 49 bestätigt)",
+  "Barclays Arena (101 → 44 bestätigt)",
+  "Nochtspeicher (97 → 35 bestätigt)",
+  "Stadeum (84 → 16 bestätigt)",
+  "Große Freiheit 36 (83 → 44 bestätigt)",
+  "Fabrik (82 → 47 bestätigt)",
+  "Markthalle (80 → 42 bestätigt)",
+  "Ernst Deutsch Theater (71 → 32 bestätigt)",
+  "Molotow (55 → 30 bestätigt)",
+  "Rudolf-Oetker-Halle (51 → 17 bestätigt)",
+  "Astra (41 → 23 bestätigt)",
+  "Mojo Club (38 → 22 bestätigt)",
+  "Batavia (27 → 0 bestätigt)",
+  "St. Michaelis (22 → 12 bestätigt)",
+  "Burg Seevetal (21 → 8 bestätigt)"
  ],
  "coverage": {
   "sample": 77,
   "found": 53,
   "rate": 69,
-  "source": "rausgegangen.de (Zufallsstichprobe vom 22.11.2026 – donnerstags übernommen)",
+  "source": "rausgegangen.de (Zufallsstichprobe vom 22.11.2026 – am 30.11. nicht möglich, übernommen)",
   "byCat": {
    "Konzerte & Musik": [
     35,
@@ -85,9 +104,9 @@
    "presale": "2026-12-01"
   },
   {
-   "id": "2027-10-24-laeiszhalle-gr-jodokcello-from-the-mountains-to-the-stars",
-   "title": "Jodokcello – »From the Mountains to the Stars«",
-   "presale": "2026-11-27"
+   "id": "2027-04-25-laeiszhalle-gr-orchester-91-fanny-fheodoroff-eman",
+   "title": "Orchester'91 / Fanny Fheodoroff / Emanuel Dantscher – Prokofjew / Rachmaninow",
+   "presale": "2026-12-11"
   }
  ]
 }
