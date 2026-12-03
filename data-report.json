@@ -1,56 +1,42 @@
 {
- "run": "2026-11-30",
- "note": "Montagslauf: 384 neue Termine, aber viele Quellen nur über Ersatzseiten lesbar, weil WebFetch im unbeaufsichtigten Lauf keine Freigaben erhielt; Abdeckungsstichprobe und Uhrzeiten-Nachtrag nicht möglich.",
- "total": 4495,
- "added": 384,
- "changed": 756,
- "removed": 146,
- "unconfirmed": 1404,
- "cancelled": 71,
- "missingTime": 971,
- "timesAdded": 30,
+ "run": "2026-12-03",
+ "note": "Donnerstagslauf mit Voll-Scan von 81 Quellen (alle Venue-Seiten diesmal lesbar, u. a. komplette Elbphilharmonie/Laeiszhalle-, Thalia-, Schauspielhaus- und Kammerspiele-Spielpläne); 328 neue Termine, Abdeckung vom 22.11. übernommen.",
+ "total": 4730,
+ "added": 328,
+ "changed": 2932,
+ "removed": 93,
+ "unconfirmed": 519,
+ "cancelled": 79,
+ "missingTime": 1003,
+ "timesAdded": 98,
  "sourcesFailed": [
-  "WebFetch-Freigaben im unbeaufsichtigten Lauf nicht erteilt: selbst gebaute Quell-URLs wurden abgelehnt, nur über Suchtreffer erreichbare Seiten lesbar – viele Quellen nur über Ersatzseiten (Songkick, mvp.de, koeln.de, berlin.de)",
   "Ticketmaster (Connector nicht verbunden)",
-  "Abdeckungsprüfung rausgegangen.de (Seiten liefern ohne JavaScript keine Termine – Abdeckung vom 22.11. übernommen)",
-  "Uhrzeiten-Nachtrag über Detailseiten (alle 150 Abrufe abgelehnt)",
-  "Theaterschiff Batavia Wedel (nicht lesbar, keine Ersatzquelle)",
-  "Polittbüro (nicht lesbar; Adresse inzwischen Centralkomitee)",
-  "Reservix, hamburg-tourism.de-Kalender (nicht lesbar)",
-  "St. Katharinen (Kirchenmusikseite nicht lesbar – nur 4 Termine über mvp.de)",
-  "Centralkomitee (Ticketshop nicht lesbar – nur 14 Termine über Songkick/mvp/Eventim)",
-  "Knust, Logo, Nochtspeicher, Große Freiheit 36, Fabrik, Markthalle, Uebel & Gefährlich, Molotow, Mojo, Grünspan (Venue-Seiten nicht lesbar – Songkick, teils nur Seite 1)",
-  "Barclays Arena (Website nicht lesbar – Songkick nur bis 18.06.2027)",
-  "Elbphilharmonie/Laeiszhalle (kombinierte Filter gesperrt – Kleine Säle und Klassik 07.–16.12. unvollständig)",
-  "Kampnagel (Kalender nur bis 30.01.2027), Literaturhaus (nur bis 25.01.2027), Staatsoper (Spielzeit 27/28 noch nicht veröffentlicht)",
-  "Stadthalle Bielefeld / Rudolf-Oetker-Halle (eigene Seiten nicht erreichbar – mvp.de/Songkick, ohne Uhrzeiten)",
-  "Speckgürtel Stade/Seevetal/Norderstedt/Reinbek nur über mvp.de/hamburg-tourism.de (unvollständig)"
+  "Centralkomitee (Ticketshop nur per JavaScript – Termine aus der Sitemap, Titel aus URL abgeleitet, kaum Uhrzeiten/Preise/Ausverkauft-Markierungen)",
+  "Rudolf-Oetker-Halle Bielefeld (Kalender nur Dezember lesbar – ergänzt über Programmübersicht/Songkick, Gastspiele 2027 evtl. unvollständig)",
+  "mvp.de (nur 03.–10.12.2026 gelesen), Eventim (Einzelseiten teils Serverfehler), hamburg.de (Kalender-Widget nicht lesbar)",
+  "Sporthalle Hamburg und Inselpark Arena (eigene Seiten gesperrt – Ersatz Songkick, ohne Uhrzeiten)",
+  "Barclays Arena (Eventseite nur JS – PDF-Kalender genutzt), Grünspan (eigene Seite nur 12 Termine – ergänzt über Funke Ticket)",
+  "Uebel & Gefährlich (nur Startseitenliste gelesen, evtl. unvollständig); Molotow und Mojo nennen nur Einlass (keine Beginnzeit)",
+  "Kampnagel (Kalender nur bis 27.02.2027), Literaturhaus (nur bis Feb. 2027), Staatsoper (Spielzeit 27/28 noch nicht veröffentlicht)",
+  "Kunstverein (Website nicht lesbar – Ersatz e-flux)",
+  "B-Quellen nicht abrufbar: rausgegangen.de, resonanzraum, Polittbüro, NDR (ndr.de gesperrt); Reservix ohne verwertbare Termine",
+  "Uhrzeiten-Nachtrag: Centralkomitee-Detailseiten nur per JS, Songkick/Molotow/Mojo ohne Beginnzeit – nur 21 von 150 ergänzt",
+  "Neue Spielorte ohne Koordinaten (Nominatim nicht abgefragt)"
  ],
  "sourcesDropped": [
-  "Gloria (159 → 24 bestätigt)",
-  "Knust (121 → 65 bestätigt)",
-  "Centralkomitee (118 → 3 bestätigt)",
-  "Logo (103 → 49 bestätigt)",
-  "Barclays Arena (101 → 44 bestätigt)",
-  "Nochtspeicher (97 → 35 bestätigt)",
-  "Stadeum (84 → 16 bestätigt)",
-  "Große Freiheit 36 (83 → 44 bestätigt)",
-  "Fabrik (82 → 47 bestätigt)",
-  "Markthalle (80 → 42 bestätigt)",
-  "Ernst Deutsch Theater (71 → 32 bestätigt)",
-  "Molotow (55 → 30 bestätigt)",
-  "Rudolf-Oetker-Halle (51 → 17 bestätigt)",
-  "Astra (41 → 23 bestätigt)",
-  "Mojo Club (38 → 22 bestätigt)",
-  "Batavia (27 → 0 bestätigt)",
-  "St. Michaelis (22 → 12 bestätigt)",
-  "Burg Seevetal (21 → 8 bestätigt)"
+  "Lokschuppen (81 → 23 bestätigt)",
+  "Rudolf-Oetker-Halle (78 → 56 bestätigt)",
+  "Schmidtchen (76 → 52 bestätigt)",
+  "Hamburger Kunsthalle (43 → 16 bestätigt)",
+  "Kulturwerk am See (TriBühne) (33 → 23 bestätigt)",
+  "Forum Bielefeld (27 → 11 bestätigt)",
+  "Nica Jazz Club (21 → 8 bestätigt)"
  ],
  "coverage": {
   "sample": 77,
   "found": 53,
   "rate": 69,
-  "source": "rausgegangen.de (Zufallsstichprobe vom 22.11.2026 – am 30.11. nicht möglich, übernommen)",
+  "source": "rausgegangen.de (Zufallsstichprobe vom 22.11.2026 – donnerstags übernommen)",
   "byCat": {
    "Konzerte & Musik": [
     35,
@@ -94,18 +80,18 @@
  },
  "presaleSoon": [
   {
-   "id": "2027-02-06-hauptkirche-st-faschingskonzert-von-allen-emporen",
-   "title": "Faschingskonzert von allen Emporen",
-   "presale": "2026-12-01"
+   "id": "2027-10-19-laeiszhalle-gr-david-garrett-immortal-classic-tour",
+   "title": "David Garrett »Immortal Classic Tour«",
+   "presale": "2026-12-04"
   },
   {
-   "id": "2027-02-21-laeiszhalle-gr-orchester-und-chor-der-universitat",
-   "title": "Orchester und Chor der Universität Hamburg – Brahms / Schumann / Schostakowitsch",
-   "presale": "2026-12-01"
+   "id": "2027-05-21-groe-freiheit-tonbandgerat",
+   "title": "Tonbandgerät",
+   "presale": "2026-12-05"
   },
   {
    "id": "2027-04-25-laeiszhalle-gr-orchester-91-fanny-fheodoroff-eman",
-   "title": "Orchester'91 / Fanny Fheodoroff / Emanuel Dantscher – Prokofjew / Rachmaninow",
+   "title": "Orchester'91 / Fanny Fheodoroff / Emanuel Dantscher",
    "presale": "2026-12-11"
   }
  ]

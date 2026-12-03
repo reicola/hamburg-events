@@ -962,5 +962,97 @@
   "district": "Altstadt",
   "group": "",
   "aliases": []
+ },
+ {
+  "name": "Parkresidenz Rahlstedt",
+  "ort": "Hamburg",
+  "district": "Rahlstedt",
+  "group": "",
+  "aliases": []
+ },
+ {
+  "name": "Rudolf Steiner Haus",
+  "ort": "Hamburg",
+  "district": "",
+  "group": "",
+  "aliases": []
+ },
+ {
+  "name": "Universo Tango",
+  "ort": "Hamburg",
+  "district": "",
+  "group": "",
+  "aliases": []
+ },
+ {
+  "name": "Kunstklinik Eppendorf",
+  "ort": "Hamburg",
+  "district": "Eppendorf",
+  "group": "",
+  "aliases": []
+ },
+ {
+  "name": "Nochtwache",
+  "ort": "Hamburg",
+  "district": "",
+  "group": "",
+  "aliases": []
+ },
+ {
+  "name": "Marias Ballroom",
+  "ort": "Hamburg",
+  "district": "",
+  "group": "",
+  "aliases": []
+ },
+ {
+  "name": "LOLA Kulturzentrum",
+  "ort": "Hamburg",
+  "district": "",
+  "group": "",
+  "aliases": []
+ },
+ {
+  "name": "Fischhalle Harburg",
+  "ort": "Hamburg",
+  "district": "Harburg",
+  "group": "",
+  "aliases": []
+ },
+ {
+  "name": "Tango Chocolate",
+  "ort": "Hamburg",
+  "district": "",
+  "group": "",
+  "aliases": []
+ },
+ {
+  "name": "St. Johannis-Harvestehude",
+  "ort": "Hamburg",
+  "district": "Harvestehude",
+  "group": "",
+  "aliases": []
+ },
+ {
+  "name": "MS Dockville Festivalgelände Wilhelmsburg",
+  "ort": "Hamburg",
+  "district": "Wilhelmsburg",
+  "group": "",
+  "aliases": []
+ },
+ {
+  "name": "Alte Schleuse",
+  "ort": "Hamburg",
+  "district": "Wilhelmsburg",
+  "group": "",
+  "aliases": [],
+  "address": "Schlengendeich 12, 21107 Hamburg"
+ },
+ {
+  "name": "WIESE eG",
+  "ort": "Hamburg",
+  "district": "",
+  "group": "",
+  "aliases": []
  }
 ]
