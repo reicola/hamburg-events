@@ -14,17 +14,20 @@
   "ort": "Hamburg",
   "url": "https://www.eventim.de/city/hamburg-7/",
   "tier": "A",
-  "last": "2026-12-03",
-  "note": "Lauf 03.12.2026: Seite 1 mit Datum; Seiten 2-3 ohne Datum, daher Einzel-Eventseiten abgerufen (viele SERVER_ERROR: u.a. Marteria Großmarkt, Kebekus, Ina Müller, Andrea Berg, Carpendale, Within Temptation, In Flames+Trivium, Bury Tomorrow"
+  "last": "2026-12-07",
+  "note": "Lauf 07.12.2026: Teilergebnis: Seiten 1–5 gelesen; nur Seite 1 mit Datum, Seiten 2–5 ohne Datum – bekannte Termine nicht einzeln nachgeladen, unbekannte stichprobenweise per Einzelseite",
+  "count": 27
  },
  {
   "id": "reservix",
   "name": "Reservix",
   "type": "Ticketportal",
   "ort": "Hamburg",
-  "url": "https://www.reservix.de",
+  "url": "https://www.reservix.de/hamburg/venue/laeiszhalle/v7061",
   "tier": "B",
-  "note": "Ersatz/Ergänzung: https://www.reservix.de/veranstaltungskalender?city=Hamburg | Lauf 03.12.2026: Stadtseite ohne Venue/Uhrzeit, nur Tournee-Zeiträume; keine verwertbaren Hamburg-Termine"
+  "note": "Ersatz/Ergänzung: https://www.reservix.de/veranstaltungskalender?city=Hamburg | Lauf 07.12.2026: Teilergebnis: Kalender-URL liefert keine Termine (nur Warenkorb, JS); über Spielortseite Laeiszhalle Seite 1 von 4 gelesen (8 von 32), weitere Seiten wegen Abruflimit offen: https://www.reservix.de/hamburg/venue/laeiszha",
+  "last": "2026-12-07",
+  "count": 8
  },
  {
   "id": "hamburg-tourism",
@@ -33,8 +36,9 @@
   "ort": "Hamburg",
   "url": "https://www.hamburg-tourism.de/sehen-erleben/veranstaltungen/veranstaltungskalender/",
   "tier": "A",
-  "last": "2026-12-03",
-  "note": "Lauf 03.12.2026: Kalender-Übersicht zeigt nur Führungen/Märkte (03.-10.12.), keine Paginierungs-URLs; 4 Termine über Einzelseiten aus WebSearch. Einzelseiten später teils client_error (Rod Stewart, Prinzen, Nannini, Hubert von Goisern, F"
+  "last": "2026-12-07",
+  "note": "Lauf 07.12.2026: Teilergebnis: Kalender zeigt pro Tag nur wenige Einträge (meist Führungen/Märkte), keine Filter-/Paging-URLs; zusätzlich Kategorieseite Konzerte & Live-Musik ausgewertet",
+  "count": 4
  },
  {
   "id": "hamburg-de",
@@ -43,8 +47,9 @@
   "ort": "Hamburg",
   "url": "https://www.hamburg.de/kultur/veranstaltungen",
   "tier": "A",
-  "last": "2026-12-03",
-  "note": "Lauf 03.12.2026: Kalender ist externes Widget (hamburgwhl.infomaxnet.de), nicht lesbar; nur Anzeigen-Highlights. Monatsseiten z.B. https://www.hamburg.de/kultur/veranstaltungen/januar vorhanden, nicht weiter verfolgt."
+  "last": "2026-12-07",
+  "note": "Lauf 07.12.2026: Teilergebnis: Widget hamburgwhl.infomaxnet.de (DE/EN) lädt Termine nur per JavaScript – keine Einzeltermine im HTML (2026-12-07); bestehende 8 Events aus Monatsseiten beibehalten",
+  "count": 8
  },
  {
   "id": "mvp",
@@ -53,8 +58,9 @@
   "ort": "Hamburg",
   "url": "https://www.mvp.de/hamburg/veranstaltungen/konzerte/",
   "tier": "A",
-  "last": "2026-12-03",
-  "note": "Lauf 03.12.2026: Teilergebnis: Seiten 1-3 (?from=0/40/80) gelesen, deckt nur 03.-10.12.2026 ab (chronologisch, >120 Termine). Ausgeschlossene Venues (Cotton Club, Hebebühne, Planetarium, Imperial, Winterhuder Fährhaus, HfMT), Orte außerh"
+  "last": "2026-12-07",
+  "note": "Lauf 07.12.2026: Teilergebnis",
+  "count": 300
  },
  {
   "id": "rausgegangen",
@@ -63,7 +69,7 @@
   "ort": "Hamburg",
   "url": "https://rausgegangen.de/hamburg/",
   "tier": "B",
-  "note": "Lauf 03.12.2026: client_error, nicht abrufbar"
+  "note": "Lauf 07.12.2026: Abruf fehlgeschlagen: Seite antwortet mit Client-Fehler (vermutlich Bot-Sperre)"
  },
  {
   "id": "songkick",
@@ -72,8 +78,9 @@
   "ort": "Hamburg",
   "url": "https://www.songkick.com/metro-areas/28498-germany-hamburg",
   "tier": "A",
-  "last": "2026-12-03",
-  "note": "Lauf 03.12.2026: nur Seiten 1–3 des Metro-Kalenders (bis 13.12.2026) plus 'Popular tickets'-Bereich; nur Venues aus der Liste übernommen"
+  "last": "2026-12-07",
+  "note": "Lauf 07.12.2026: Teilergebnis: Metro-Seiten 1–6 gelesen (teils ältere gespeicherte Kopien), deckt 07.12.2026–03.02.2027 ab, Lücke ca. 21.–26.01.2027; nur Spielorte aus venues.txt, die nicht über Venue-Kalender abgedeckt sind (plus fehlen",
+  "count": 170
  },
  {
   "id": "elbphilharmonie",
@@ -82,7 +89,8 @@
   "ort": "HafenCity",
   "url": "https://www.elbphilharmonie.de/de/programm/",
   "tier": "A",
-  "last": "2026-12-03"
+  "last": "2026-12-07",
+  "count": 369
  },
  {
   "id": "laeiszhalle",
@@ -91,7 +99,9 @@
   "ort": "Neustadt",
   "url": "https://www.elbphilharmonie.de/de/programm/?venue=laeiszhalle",
   "tier": "A",
-  "last": "2026-12-03"
+  "last": "2026-12-07",
+  "count": 266,
+  "note": "Lauf 07.12.2026: Großer und Kleiner Saal vollständig bis Horizont gelesen; Studio E nicht abrufbar (keine Saal-Ansicht gefunden)"
  },
  {
   "id": "barclays",
@@ -100,8 +110,9 @@
   "ort": "Bahrenfeld",
   "url": "https://www.barclays-arena.de/events",
   "tier": "A",
-  "last": "2026-12-03",
-  "note": "Lauf 03.12.2026: Termine aus PDF-Kalender (Eventseite lädt per JS nur 12 Termine); Event-Links teils Songkick, sonst Übersichtsseite. Nimo 09.12. verlegt. Ab 16.06.2028 (Grönemeyer u. a.) jenseits Horizont ausgelassen; Sport, Messe, Aren"
+  "last": "2026-12-07",
+  "note": "Ersatz/Ergänzung: https://www.barclays-arena.de/events-tickets/pdf/ | Lauf 07.12.2026: Event-PDF der Arena genutzt (Liste nur 12 Einträge per 'Mehr laden'); Sport, Messe, Arena Rave, Disney On Ice, KPop Demon Hunters, Night of Freestyle, Weihnachtssingen ausgelassen; Detail-URLs nur für erste Einträge beka",
+  "count": 118
  },
  {
   "id": "sporthalle",
@@ -110,8 +121,9 @@
   "ort": "Winterhude",
   "url": "https://www.songkick.com/venues/508211-hamburg-sporthalle/calendar",
   "tier": "A",
-  "note": "Lauf 03.12.2026: Clipper-Seite robots-gesperrt; Ersatz Songkick (keine Uhrzeiten)",
-  "last": "2026-12-03"
+  "note": "Lauf 07.12.2026: clipper.php nicht abrufbar (robots); Songkick-Ersatz, Stand der Seite 2026-09-25, ohne Uhrzeiten",
+  "last": "2026-12-07",
+  "count": 26
  },
  {
   "id": "inselpark",
@@ -120,8 +132,9 @@
   "ort": "Wilhelmsburg",
   "url": "https://songkick.com/venues/4558923-inselpark-arena/calendar",
   "tier": "A",
-  "last": "2026-12-03",
-  "note": "Lauf 03.12.2026: inselpark-arena.de nicht abrufbar (robots); Ersatz Songkick + hamburg-tourism.de (Uhrzeiten). Bruce Dickinson 19.11.2027 nur aus Suchtreffer bekannt, nicht aufgenommen"
+  "last": "2026-12-07",
+  "note": "Lauf 07.12.2026: Gestört aber Geil (DJ) ausgelassen",
+  "count": 13
  },
  {
   "id": "volkspark",
@@ -130,8 +143,9 @@
   "ort": "Bahrenfeld",
   "url": "https://www.songkick.com/venues/93566-volksparkstadion/calendar",
   "tier": "A",
-  "last": "2026-12-03",
-  "note": "Lauf 03.12.2026: Die Fantastischen Vier 23.06.2028 jenseits Horizont ausgelassen; Open Air am Volkspark via songkick.com/venues/3453179-open-air-am-volkspark"
+  "last": "2026-12-07",
+  "note": "Lauf 03.12.2026: Die Fantastischen Vier 23.06.2028 jenseits Horizont ausgelassen; Open Air am Volkspark via songkick.com/venues/3453179-open-air-am-volkspark",
+  "count": 3
  },
  {
   "id": "stadtpark",
@@ -140,8 +154,9 @@
   "ort": "Winterhude",
   "url": "https://stadtparkopenair.de/",
   "tier": "A",
-  "last": "2026-12-03",
-  "note": "Lauf 03.12.2026: Beginnzeiten nicht auf Übersicht; Lütt im Park (Kinder) und Poetry Slam 12.08.2028 (jenseits Horizont) ausgelassen"
+  "last": "2026-12-07",
+  "note": "Lauf 07.12.2026: Lütt im Park ausgelassen; BEST OF POETRY SLAM laut Detailseite 12.08.2028 (außerhalb Horizont)",
+  "count": 19
  },
  {
   "id": "trabrennbahn",
@@ -151,7 +166,7 @@
   "url": "https://www.trabrennbahn-bahrenfeld.de",
   "tier": "B",
   "last": "2026-12-03",
-  "note": "Lauf 03.12.2026: Keine Konzerttermine 2027 gefunden (Songkick 0 upcoming, hamburg-tourism nur Flohmarkt); Venue daher nicht unter newVenues"
+  "note": "Lauf 07.12.2026: kj.de nicht abrufbar: Startseite nur als gespeicherte Kopie (ohne Trabrennbahn-Termine), konzerte.html/venues.html/news.html wiederholt mit robots.txt-Fehler abgewiesen. Websuche, rausgegangen (0 Veranstaltungen) und Ban"
  },
  {
   "id": "cch",
@@ -160,7 +175,9 @@
   "ort": "St. Pauli",
   "url": "https://www.cch.de/en/whats-on/cch-event-calendar",
   "tier": "A",
-  "last": "2026-12-03"
+  "last": "2026-12-07",
+  "count": 38,
+  "note": "Lauf 07.12.2026: Uhrzeiten/Säle aus Detailseiten (Stichproben neu geprüft); Kongresse, Musicals (Elvis, Phantom der Oper) und Lichterkinder ausgelassen; BIG3 Festival (DanceEvents, 13–6 Uhr) ausgelassen"
  },
  {
   "id": "georg-elser",
@@ -169,8 +186,9 @@
   "ort": "Barmbek",
   "url": "https://www.songkick.com/venues/4427348-georg-elser-halle/calendar",
   "tier": "A",
-  "last": "2026-12-03",
-  "note": "Lauf 03.12.2026: TKKG und Bobby & Max (je Doppelvorstellungen, vermutlich Kinder-/Familienformat) ausgelassen"
+  "last": "2026-12-07",
+  "note": "Lauf 07.12.2026: TKKG und Bobby & Max (Familienformate) ausgelassen",
+  "count": 21
  },
  {
   "id": "docks",
@@ -179,8 +197,9 @@
   "ort": "St. Pauli",
   "url": "https://www.songkick.com/venues/29587-docks-hamburg/calendar",
   "tier": "A",
-  "last": "2026-12-03",
-  "note": "Lauf 03.12.2026: Rave/DJ-Festivals (Vertile, Rooler, Arena Rave, BassQuake, Cascada, Boom Room, VENDEX, ATB, Brennan Heart, Deborah De Luca, D-Block & S-te-Fan) ausgelassen"
+  "last": "2026-12-07",
+  "note": "Lauf 07.12.2026: Rave/DJ-Events (Arena Rave, BassQuake, Boom Room, ATB, VENDEX, Brennan Heart, D-Block & S-te-Fan, Deborah De Luca, Komacasper) ausgelassen",
+  "count": 24
  },
  {
   "id": "grossefreiheit",
@@ -189,18 +208,20 @@
   "ort": "St. Pauli",
   "url": "https://grossefreiheit36.de/events",
   "tier": "A",
-  "last": "2026-12-03",
-  "note": "Lauf 03.12.2026: Zeiten von Detailseiten (Beginn); keine Preise auf der Website; XXL-/Mamma-Mia-Partys, Heavysaurus, Boxen, Sing Ding, Stereoact (Clubnacht-Hybrid) ausgelassen; Kaiserkeller-Programm nicht auf der Seite gelistet (nur Heav"
+  "last": "2026-12-07",
+  "note": "Lauf 03.12.2026: Zeiten von Detailseiten (Beginn); keine Preise auf der Website; XXL-/Mamma-Mia-Partys, Heavysaurus, Boxen, Sing Ding, Stereoact (Clubnacht-Hybrid) ausgelassen; Kaiserkeller-Programm nicht auf der Seite gelistet (nur Heav",
+  "count": 77
  },
  {
   "id": "markthalle",
   "name": "Markthalle",
   "type": "Club",
   "ort": "Altstadt",
-  "url": "https://markthalle-hamburg.de/konzerte/",
+  "url": "https://markthalle-hamburg.de/programme/liste/",
   "tier": "A",
-  "last": "2026-12-03",
-  "note": "Lauf 03.12.2026: Liste zeigt Einlass; Beginn je Termin von Detailseiten übernommen; Partys und Kinderkonzert (Senta) ausgelassen"
+  "last": "2026-12-07",
+  "note": "Lauf 07.12.2026: Termine/Status aus /programm/ und /programme/liste/ (Liste zeigt nur Einlass); Beginn, Preise, Kategorien aus Detailseiten-Daten des Vorlaufs übernommen (gleiche URL); /konzerte/ und Startseite per WebFetch nicht freigeg",
+  "count": 79
  },
  {
   "id": "fabrik",
@@ -209,8 +230,9 @@
   "ort": "Ottensen",
   "url": "https://fabrik.de/programm",
   "tier": "A",
-  "last": "2026-12-03",
-  "note": "Lauf 03.12.2026: Seite >100k Zeichen, per offset vollständig gelesen; Partys, Schultheater, Convention, Kinder/Familie, Sing-Along, Young ClassX ausgelassen"
+  "last": "2026-12-07",
+  "note": "Lauf 07.12.2026: Programmseite vollständig gelesen (inkl. Restabschnitt ab Offset); Partys/Tanznächte, Schultheater, Comic-Convention, Kinder & Familie (inkl. Figarinos Fahrradladen), ABBA Sing-Along und Young ClassX ausgelassen.",
+  "count": 87
  },
  {
   "id": "knust",
@@ -219,7 +241,8 @@
   "ort": "St. Pauli",
   "url": "https://knusthamburg.de/programm/",
   "tier": "A",
-  "last": "2026-12-03"
+  "last": "2026-12-07",
+  "count": 127
  },
  {
   "id": "gruenspan",
@@ -228,8 +251,9 @@
   "ort": "St. Pauli",
   "url": "https://www.gruenspan.de/konzerte/",
   "tier": "A",
-  "last": "2026-12-03",
-  "note": "Ersatz/Ergänzung: https://www.funke-ticket.de/spielstaetten/gruenspan.html | Lauf 03.12.2026: Grünspan-Seite zeigt nur 12 Termine (Mehr-laden per JS), Songkick veraltet/lückenhaft; ergänzt über Funke-Ticket-Venueliste (40 Termine, Preise inkl. Geb.) und Grünspan-Detailseiten; Sing dela Sing (Mitsingen) ausgelasse"
+  "last": "2026-12-07",
+  "note": "Ersatz/Ergänzung: https://www.funke-ticket.de/spielstaetten/gruenspan.html | Lauf 07.12.2026: Teilergebnis: Grünspan-Programmseite zeigt nur 12 Termine (Rest per JS); ergänzt über funke-ticket.de/spielstaetten/gruenspan.html (42 Termine, Preise inkl. Gebühren, Beginnzeiten); neue Termine nur mit funke-Angaben (Ti",
+  "count": 48
  },
  {
   "id": "mojo",
@@ -238,8 +262,9 @@
   "ort": "St. Pauli",
   "url": "https://www.mojo.de/programme/",
   "tier": "A",
-  "last": "2026-12-03",
-  "note": "Lauf 03.12.2026: Beginnzeit nirgends angegeben (nur Einlass, in note); Clubnächte/DJ/Mo´Jams ausgelassen"
+  "last": "2026-12-07",
+  "note": "Lauf 03.12.2026: Beginnzeit nirgends angegeben (nur Einlass, in note); Clubnächte/DJ/Mo´Jams ausgelassen",
+  "count": 39
  },
  {
   "id": "uebel",
@@ -248,8 +273,9 @@
   "ort": "St. Pauli",
   "url": "https://www.uebelundgefaehrlich.com",
   "tier": "A",
-  "last": "2026-12-03",
-  "note": "Lauf 03.12.2026: Startseitenliste gelesen (Clubnächte/Partys ausgelassen); Gegenprüfung über /veranstaltungen/ wegen WebFetch-Limit nicht möglich, Liste evtl. unvollständig"
+  "last": "2026-12-07",
+  "note": "Lauf 07.12.2026: Startseite (Stand-Kopie 06.12.) gelesen; Partys/DJ-Nächte ausgelassen; /veranstaltungen/-Übersicht nicht separat abrufbar",
+  "count": 60
  },
  {
   "id": "molotow",
@@ -258,8 +284,9 @@
   "ort": "St. Pauli",
   "url": "https://www.molotowclub.com/programm/programm.php",
   "tier": "A",
-  "last": "2026-12-03",
-  "note": "Lauf 03.12.2026: Molotow nennt nur Einlass (auch auf Detailseiten), daher kein time-Feld, Einlass in note; Partys/Quiz/Bingo ausgelassen"
+  "last": "2026-12-07",
+  "note": "Lauf 07.12.2026: Programmseite (Stand-Kopie 06.12.) vollständig gelesen; Partys/DJ/Quiz/Bingo ausgelassen; Impro-Show (nr=69629-Folgetermin) ohne lesbares Datum ausgelassen",
+  "count": 56
  },
  {
   "id": "logo",
@@ -268,7 +295,8 @@
   "ort": "Rotherbaum",
   "url": "https://www.logohamburg.de/programm/",
   "tier": "A",
-  "last": "2026-12-03"
+  "last": "2026-12-07",
+  "count": 114
  },
  {
   "id": "bahnhofpauli",
@@ -277,7 +305,8 @@
   "ort": "St. Pauli",
   "url": "https://www.songkick.com/venues/3163919-bahnhof-pauli/calendar",
   "tier": "A",
-  "last": "2026-12-03"
+  "last": "2026-12-07",
+  "count": 42
  },
  {
   "id": "nochtspeicher",
@@ -286,8 +315,9 @@
   "ort": "St. Pauli",
   "url": "https://nochtspeicher.de/ (Seiten ?start=20,40,60,80,100)",
   "tier": "A",
-  "last": "2026-12-03",
-  "note": "Lauf 03.12.2026: Paginierung in 20er-Schritten; Poetry Slams (offene Anmeldung) und Swingtanz ausgelassen"
+  "last": "2026-12-07",
+  "note": "Lauf 03.12.2026: Paginierung in 20er-Schritten; Poetry Slams (offene Anmeldung) und Swingtanz ausgelassen",
+  "count": 94
  },
  {
   "id": "hafenklang",
@@ -296,7 +326,8 @@
   "ort": "Altona",
   "url": "https://www.songkick.com/venues/93248-hafenklang/calendar",
   "tier": "A",
-  "last": "2026-12-03"
+  "last": "2026-12-07",
+  "count": 22
  },
  {
   "id": "indra",
@@ -305,7 +336,8 @@
   "ort": "St. Pauli",
   "url": "https://www.songkick.com/venues/587811-indra/calendar",
   "tier": "A",
-  "last": "2026-12-03"
+  "last": "2026-12-07",
+  "count": 4
  },
  {
   "id": "kent",
@@ -314,7 +346,8 @@
   "ort": "St. Pauli",
   "url": "https://www.songkick.com/venues/4433174-kent-club/calendar",
   "tier": "A",
-  "last": "2026-12-03"
+  "last": "2026-12-07",
+  "count": 18
  },
  {
   "id": "betty",
@@ -323,7 +356,9 @@
   "ort": "St. Pauli",
   "url": "https://www.songkick.com/venues/4611889-betty/calendar",
   "tier": "A",
-  "last": "2026-12-03"
+  "last": "2026-12-07",
+  "count": 29,
+  "note": "Lauf 07.12.2026: Songkick-Seite nur als Stand 2026-11-06 abrufbar"
  },
  {
   "id": "kulturkirche",
@@ -332,7 +367,8 @@
   "ort": "Altona",
   "url": "https://www.songkick.com/venues/515941-kulturkirche-altona/calendar",
   "tier": "A",
-  "last": "2026-12-03"
+  "last": "2026-12-07",
+  "count": 3
  },
  {
   "id": "michel",
@@ -341,8 +377,9 @@
   "ort": "Neustadt",
   "url": "https://st-michaelis.de/musik/karten-web-shop-konzerte/",
   "tier": "A",
-  "last": "2026-12-03",
-  "note": "Lauf 03.12.2026: ausgelassen: Weihnachtskonzert zum Mitsingen, Abschiedskonzert Röder (Eintritt frei), Turmblasen"
+  "last": "2026-12-07",
+  "note": "Lauf 07.12.2026: Ausgelassen: Mitsingkonzert, Turmblasen, Abschiedskonzert Röder (Eintritt frei)",
+  "count": 28
  },
  {
   "id": "resonanzraum",
@@ -352,7 +389,7 @@
   "url": "https://www.resonanzraum.net",
   "tier": "B",
   "last": "2026-11-30",
-  "note": "Lauf 03.12.2026: robots.txt unreachable, nicht abrufbar"
+  "note": "Lauf 07.12.2026: Abruf nicht möglich: robots.txt von www.resonanzraum.net nicht erreichbar (ROBOTS_UNREACHABLE, 2026-12-07)"
  },
  {
   "id": "staatsoper",
@@ -361,8 +398,9 @@
   "ort": "Neustadt",
   "url": "https://www.die-hamburgische-staatsoper.de/de/kalender",
   "tier": "A",
-  "last": "2026-12-03",
-  "note": "Lauf 03.12.2026: Kalender ohne Einzel-Event-Links im Text; url = Kalenderseite. Philharmonische Konzerte (Elbphilharmonie/Laeiszhalle), Kuppel- und Ernst-Deutsch-Theater-Termine mit realem Spielort."
+  "last": "2026-12-07",
+  "note": "Lauf 03.12.2026: Kalender ohne Einzel-Event-Links im Text; url = Kalenderseite. Philharmonische Konzerte (Elbphilharmonie/Laeiszhalle), Kuppel- und Ernst-Deutsch-Theater-Termine mit realem Spielort.",
+  "count": 200
  },
  {
   "id": "schauspielhaus",
@@ -371,8 +409,9 @@
   "ort": "St. Georg",
   "url": "https://schauspielhaus.de/spielplan?schedule%5B0%5D=month%3AJJJJ-MM",
   "tier": "A",
-  "last": "2026-12-03",
-  "note": "Lauf 03.12.2026: Juli-Sept. 2027 leer; ausgelassen: Die Stadt der Träumenden Bücher (Familienstück, ab 10 J.), Open Stage, Fachtag 'Kultur. Digitalität. Nachhaltigkeit.', Platten & Spiele (DJ)"
+  "last": "2026-12-07",
+  "note": "Lauf 03.12.2026: Juli-Sept. 2027 leer; ausgelassen: Die Stadt der Träumenden Bücher (Familienstück, ab 10 J.), Open Stage, Fachtag 'Kultur. Digitalität. Nachhaltigkeit.', Platten & Spiele (DJ)",
+  "count": 122
  },
  {
   "id": "thalia",
@@ -381,8 +420,9 @@
   "ort": "Altstadt",
   "url": "https://www.thalia-theater.de/de/termine",
   "tier": "A",
-  "last": "2026-12-03",
-  "note": "Lauf 03.12.2026: Terminseite /de/termine zeigt nur 4 Tage, Stückübersicht lädt per JS; Termine aus allen Stückseiten der sitemap-events.xml plus /de/lessingtage, /de/extras-Reihen (Wir müssen reden, Umbrüche, Zuhören-Erinnern) und Nachta"
+  "last": "2026-12-07",
+  "note": "Lauf 07.12.2026: Terminseite /de/termine zeigt nur 3 Tage (Filter-URLs robots-gesperrt); Termine aus allen Stückseiten der sitemap-events.xml plus /de/lessingtage, Extras-Reihen (Wir müssen reden, Umbrüche, Zuhören-Erinnern, Freiflug, Na",
+  "count": 195
  },
  {
   "id": "kampnagel",
@@ -391,8 +431,9 @@
   "ort": "Winterhude",
   "url": "https://kampnagel.de/kalender",
   "tier": "A",
-  "last": "2026-12-03",
-  "note": "Lauf 03.12.2026: Kalender veröffentlicht nur bis 27.02.2027; Nordwind-/kandthecity-Termine an Fremdspielorten mit deren Venue-Namen."
+  "last": "2026-12-07",
+  "note": "Lauf 07.12.2026: Kalender veröffentlicht weiterhin nur bis 27.02.2027 (keine weiteren Monate); Serien je Produktion als ein Event mit date/end; Führungen, Kurse (K3), Migrantpolitan-Community-Formate, Queereoké ausgelassen",
+  "count": 23
  },
  {
   "id": "stpaulitheater",
@@ -401,8 +442,9 @@
   "ort": "St. Pauli",
   "url": "https://www.st-pauli-theater.de/spielplan/",
   "tier": "A",
-  "last": "2026-12-03",
-  "note": "Ersatz/Ergänzung: https://www.st-pauli-theater.de/ | Lauf 03.12.2026: Spielplan nur per JS; Startseite (Programmliste), Kategorieseiten und Detailseiten genutzt"
+  "last": "2026-12-07",
+  "note": "Ersatz/Ergänzung: https://www.st-pauli-theater.de/ | Lauf 07.12.2026: Spielplan per JS; Termine über Startseite und Detailseiten gelesen",
+  "count": 34
  },
  {
   "id": "ernstdeutsch",
@@ -411,18 +453,20 @@
   "ort": "Uhlenhorst",
   "url": "https://www.ernst-deutsch-theater.de/spielplan",
   "tier": "A",
-  "last": "2026-12-03",
-  "note": "Lauf 03.12.2026: Nur Gastspiele/Comedy/Lesungen/Konzerte; Eigenproduktionen, Kinderstücke, Singalong, Ballettschule ausgelassen; Preise meist nicht auf Seite"
+  "last": "2026-12-07",
+  "note": "Lauf 07.12.2026: Monatsansichten teils veraltet (Cache); ergänzt über /programm und Detailseiten",
+  "count": 68
  },
  {
   "id": "schmidt",
   "name": "Schmidt Theater / Schmidts Tivoli",
   "type": "Theater",
   "ort": "St. Pauli",
-  "url": "https://www.tivoli.de/programm-tickets/spielplan",
+  "url": "https://www.tivoli.de/programm-tickets/alle-veranstaltungen",
   "tier": "A",
-  "last": "2026-12-03",
-  "note": "Lauf 03.12.2026: Spielplan nur per JS; Termine aus Detailseiten (A-Z-Liste) gelesen, Detailseiten zeigen teils nur die nächsten Termine"
+  "last": "2026-12-07",
+  "note": "Lauf 07.12.2026: Spielplan per JS („Mehr laden“); Termine über A–Z-Liste und Detailseiten gelesen; Musicals, Kindertheater, Schlagermove ausgeschlossen",
+  "count": 168
  },
  {
   "id": "almahoppe",
@@ -431,7 +475,8 @@
   "ort": "Eppendorf",
   "url": "https://www.almahoppe.de/spielplan/",
   "tier": "A",
-  "last": "2026-12-03"
+  "last": "2026-12-07",
+  "count": 156
  },
  {
   "id": "polittbuero",
@@ -440,7 +485,7 @@
   "ort": "St. Georg",
   "url": "https://www.polittbuero.de",
   "tier": "B",
-  "note": "Lauf 03.12.2026: robots.txt unreachable, nicht abrufbar"
+  "note": "Lauf 07.12.2026: Abruf nicht möglich: robots.txt von www.polittbuero.de und polittbuero.de nicht erreichbar (ROBOTS_UNREACHABLE, 2026-12-07); Seite evtl. offline"
  },
  {
   "id": "laeiszkammermusik",
@@ -449,7 +494,7 @@
   "ort": "Hamburg",
   "url": "https://www.ndr.de/orchester_chor/",
   "tier": "B",
-  "note": "Lauf 03.12.2026: SITE_BLOCKED (ndr.de gesperrt)"
+  "note": "Lauf 07.12.2026: Abruf nicht möglich: www.ndr.de für WebFetch gesperrt (SITE_BLOCKED, 2026-12-07)"
  },
  {
   "id": "kunsthalle",
@@ -458,7 +503,8 @@
   "ort": "St. Georg",
   "url": "https://www.hamburger-kunsthalle.de/de/ausstellungen",
   "tier": "A",
-  "last": "2026-12-03"
+  "last": "2026-12-07",
+  "count": 13
  },
  {
   "id": "deichtorhallen",
@@ -467,7 +513,9 @@
   "ort": "Altstadt",
   "url": "https://www.deichtorhallen.de/ausstellungen",
   "tier": "A",
-  "last": "2026-12-03"
+  "last": "2026-12-07",
+  "count": 4,
+  "note": "Lauf 07.12.2026: TANZ! ohne eigenen Link; Sammlung Falckenberg separat in falckenberg.json"
  },
  {
   "id": "bucerius",
@@ -476,7 +524,8 @@
   "ort": "Altstadt",
   "url": "https://www.buceriuskunstforum.de",
   "tier": "A",
-  "last": "2026-12-03"
+  "last": "2026-12-07",
+  "count": 3
  },
  {
   "id": "mkg",
@@ -485,8 +534,9 @@
   "ort": "St. Georg",
   "url": "https://www.mkg-hamburg.de/ausstellungen",
   "tier": "A",
-  "last": "2026-12-03",
-  "note": "Lauf 03.12.2026: Sammlungspräsentationen ohne Enddatum (Inspiration SWANA, Die Fassung bewahren, Inspiration Japan) ausgelassen"
+  "last": "2026-12-07",
+  "note": "Lauf 07.12.2026: Ohne Enddatum ausgelassen: Von der SPIEGEL-Kantine in die Sammlung, Inspiration SWANA, Die Fassung bewahren, Inspiration Japan",
+  "count": 9
  },
  {
   "id": "kunstverein",
@@ -495,8 +545,9 @@
   "ort": "Altstadt",
   "url": "https://www.kunstverein.de",
   "tier": "A",
-  "last": "2026-12-03",
-  "note": "Lauf 03.12.2026: kunstverein.de nicht lesbar (JS-Seite/Proxy 403); Ersatz e-flux, nur aktuelle Ausstellung gefunden"
+  "last": "2026-12-07",
+  "note": "Lauf 07.12.2026: Teilergebnis: kunstverein.de liefert keinen Inhalt (JS-App); Ersatz e-flux und hamburg-tourism.de",
+  "count": 2
  },
  {
   "id": "kunsthaus",
@@ -505,7 +556,9 @@
   "ort": "Altstadt",
   "url": "https://www.kunsthaushamburg.de/",
   "tier": "A",
-  "last": "2026-12-03"
+  "last": "2026-12-07",
+  "count": 2,
+  "note": "Lauf 07.12.2026: Projekt MADEYOULOOK ohne Enddatum ausgelassen"
  },
  {
   "id": "barlach",
@@ -514,7 +567,9 @@
   "ort": "Othmarschen",
   "url": "https://www.barlach-haus.de",
   "tier": "A",
-  "last": "2026-12-03"
+  "last": "2026-12-07",
+  "count": 2,
+  "note": "Lauf 07.12.2026: Sammlungspräsentation REICHLICH BARLACH ohne Datum ausgelassen"
  },
  {
   "id": "falckenberg",
@@ -523,7 +578,8 @@
   "ort": "Harburg",
   "url": "https://www.deichtorhallen.de",
   "tier": "B",
-  "last": "2026-12-03"
+  "last": "2026-12-07",
+  "count": 1
  },
  {
   "id": "marks",
@@ -532,17 +588,20 @@
   "ort": "Rotherbaum",
   "url": "https://markk-hamburg.de",
   "tier": "B",
-  "last": "2026-12-03"
+  "last": "2026-12-07",
+  "count": 5,
+  "note": "Lauf 07.12.2026: Detailseite Bilderechos aus Peru nicht lesbar (Startdatum fehlt); Zwischenraum-Präsentationen ohne Datum ausgelassen"
  },
  {
   "id": "shmh",
   "name": "Museum für Hamburgische Geschichte",
   "type": "Museum",
   "ort": "Hamburg",
-  "url": "https://www.shmh.de",
+  "url": "https://www.shmh.de/museum-fuer-hamburgische-geschichte/",
   "tier": "B",
-  "note": "Lauf 03.12.2026: keine Sonderausstellungen im Museum für Hamburgische Geschichte gelistet (nur Altonaer Museum, Museum der Arbeit, Jenisch Haus, Hafenmuseum)",
-  "last": "2026-12-03"
+  "note": "Lauf 07.12.2026: Museum für Hamburgische Geschichte wegen Modernisierung geschlossen; keine aktuellen oder angekündigten Ausstellungen",
+  "last": "2026-12-07",
+  "count": 0
  },
  {
   "id": "norderstedt-tribuehne",
@@ -551,8 +610,9 @@
   "ort": "Norderstedt",
   "url": "https://www.tribuehne.de/programm",
   "tier": "A",
-  "last": "2026-12-03",
-  "note": "Lauf 03.12.2026: Seiten 1-5 gelesen (Folgeseiten per ?tx_goldevent_fe1[currentPage]=N); Seite-2-Termine ohne Detail-URL verlinken auf /programm"
+  "last": "2026-12-07",
+  "note": "Lauf 07.12.2026: Alle 4 Seiten gelesen; ausgelassen: Kinder-/Amateurtheater (Theater Pur, Neues Theater, Life e.V., Puppentheater), Partys, Krimidinner, Amateur-Folklorekonzert",
+  "count": 21
  },
  {
   "id": "wedel",
@@ -561,7 +621,9 @@
   "ort": "Wedel",
   "url": "https://www.batavia-wedel.de/programm/",
   "tier": "A",
-  "last": "2026-12-03"
+  "last": "2026-12-07",
+  "count": 24,
+  "note": "Lauf 07.12.2026: Programm Dez 2026–Mai 2027 vollständig; Boeing-Boeing (Ensemble-Laufserie) als ein Event; ausgelassen: Kindertheater, Kneipenabende, DJ-Abend, geschlossene Gesellschaft, Infoabend"
  },
  {
   "id": "reinbek",
@@ -570,8 +632,9 @@
   "ort": "Reinbek",
   "url": "https://www.schloss-reinbek.de/de/kulturprogramm/veranstaltungskalender/",
   "tier": "A",
-  "last": "2026-12-03",
-  "note": "Ersatz/Ergänzung: https://www.hamburg-tourism.de/sehen-erleben/veranstaltungen/veranstaltungsorte/schloss-reinbek/ | Lauf 03.12.2026: Kalender lädt dynamisch (nur Ausstellungen sichtbar); Termine aus hamburg-tourism.de-Venueseite + Abo-Broschüre 26/27 PDF; Giora Feidman 19.03.2027 (regioactive) nicht lesbar"
+  "last": "2026-12-07",
+  "note": "Ersatz/Ergänzung: https://www.hamburg-tourism.de/sehen-erleben/veranstaltungen/veranstaltungsorte/schloss-reinbek/ | Lauf 07.12.2026: Teilergebnis: Kalender lädt dynamisch; Ausstellungen von schloss-reinbek.de, Termine über hamburg-tourism.de (nur nächste 10, bis Feb 2027) plus Konzertreihe-Broschüre; Kinderstücke ausgelassen",
+  "count": 10
  },
  {
   "id": "stade",
@@ -580,8 +643,9 @@
   "ort": "Stade",
   "url": "https://www.stadeum.de/veranstaltungen",
   "tier": "A",
-  "last": "2026-12-03",
-  "note": "Lauf 03.12.2026: Paginierung per ?start=25/50/75/90/110 (Offsets inkonsistent, überlappend gelesen)"
+  "last": "2026-12-07",
+  "note": "Lauf 07.12.2026: Alle Seiten gelesen (start=0/25/50, limitstart=75/100; ?start=75/100 lieferten veraltete Cache-Kopien). Ausgelassen: Kinder/Schule, Workshops, Musicals, Rudelsingen/Mitsingen, Bälle, Bingo",
+  "count": 86
  },
  {
   "id": "seevetal",
@@ -590,8 +654,9 @@
   "ort": "Seevetal",
   "url": "https://www.burg-seevetal.de/portal/aseiten/veranstaltungen-1000-10.html",
   "tier": "A",
-  "last": "2026-12-03",
-  "note": "Lauf 03.12.2026: Seiten p=1-3 gelesen"
+  "last": "2026-12-07",
+  "note": "Lauf 07.12.2026: Alle 3 Seiten (37 Einträge) gelesen; ausgelassen: Rudelsingen, Börsen, Messen, Kinder-Wissenschaftsshow, Gruseldinner, plattdeutsches Amateurtheater",
+  "count": 20
  },
  {
   "id": "ewerk",
@@ -600,8 +665,9 @@
   "ort": "Köln",
   "url": "https://www.e-werk-cologne.com/programm/",
   "tier": "A",
-  "last": "2026-12-03",
-  "note": "Lauf 03.12.2026: Seite listet 38 Termine (2 Seiten); Kostümflohmarkt ausgelassen"
+  "last": "2026-12-07",
+  "note": "Lauf 03.12.2026: Seite listet 38 Termine (2 Seiten); Kostümflohmarkt ausgelassen",
+  "count": 38
  },
  {
   "id": "palladium",
@@ -610,8 +676,9 @@
   "ort": "Köln",
   "url": "https://www.palladium-koeln.de/programm/",
   "tier": "A",
-  "last": "2026-12-03",
-  "note": "Lauf 03.12.2026: Messen, Partys/DJ, Musical, Kindershow ausgelassen; Mickie Krause 04.11.2028 jenseits Horizont"
+  "last": "2026-12-07",
+  "note": "Lauf 03.12.2026: Messen, Partys/DJ, Musical, Kindershow ausgelassen; Mickie Krause 04.11.2028 jenseits Horizont",
+  "count": 73
  },
  {
   "id": "gloria",
@@ -620,8 +687,9 @@
   "ort": "Köln",
   "url": "https://gloria.koeln/programm",
   "tier": "A",
-  "last": "2026-12-03",
-  "note": "Lauf 03.12.2026: Partys/Mitsingformate ausgelassen; einige Gloria-Veranstaltungen finden in E-Werk/Tanzbrunnen/Luxor/Stadthalle/Carlswerk statt"
+  "last": "2026-12-07",
+  "note": "Lauf 07.12.2026: Teilergebnis möglich: sehr lange Seite abschnittsweise gelesen; Partys/Mitsingformate und Termine in fremden Spielorten ausgelassen",
+  "count": 160
  },
  {
   "id": "columbiahalle",
@@ -630,8 +698,9 @@
   "ort": "Berlin",
   "url": "https://columbiahalle.berlin/veranstaltungen.html",
   "tier": "A",
-  "last": "2026-12-03",
-  "note": "Lauf 03.12.2026: Columbia Theater über https://columbia-theater.de gelesen (Halle-Seite listet Theater nicht); Columbia-Theater-Seite ohne Uhrzeiten/Preise"
+  "last": "2026-12-07",
+  "note": "Lauf 07.12.2026: Columbia Theater (columbia-theater.de) ohne Uhrzeiten in der Übersicht; Einzelseiten nicht abgerufen (Ausnahme Goldroger)",
+  "count": 138
  },
  {
   "id": "astra",
@@ -640,17 +709,20 @@
   "ort": "Berlin",
   "url": "https://www.astra-berlin.de",
   "tier": "A",
-  "last": "2026-12-03"
+  "last": "2026-12-07",
+  "count": 41,
+  "note": "Lauf 07.12.2026: Programm von astra-berlin.de gelesen (Beginnzeiten, Status ergänzt; keine Preise angegeben); Partys/Quiz ausgelassen; Blutengel (05.06.27) nur Songkick"
  },
  {
   "id": "festsaal",
   "name": "Festsaal Kreuzberg",
   "type": "Club",
   "ort": "Berlin",
-  "url": "https://www.festsaal-kreuzberg.de",
+  "url": "https://www.songkick.com/venues/79681-festsaal-kreuzberg/calendar",
   "tier": "A",
-  "last": "2026-12-03",
-  "note": "Lauf 03.12.2026: Venue-Seite zeigt keine Termine (nur Platzhalter); Songkick ohne Uhrzeiten"
+  "last": "2026-12-07",
+  "note": "Lauf 07.12.2026: festsaal-kreuzberg.de abrufbar, aber Programm wird per JavaScript nachgeladen (keine Termine im Seitentext); weiterhin Songkick-Venuekalender ohne Uhrzeiten/Preise; Ergänzungen aus Lido-Website (Nichtseattle-Zusatzshow, ",
+  "count": 43
  },
  {
   "id": "lido",
@@ -659,7 +731,9 @@
   "ort": "Berlin",
   "url": "https://www.lido-berlin.de",
   "tier": "A",
-  "last": "2026-12-03"
+  "last": "2026-12-07",
+  "count": 75,
+  "note": "Lauf 07.12.2026: Programm von lido-berlin.de gelesen (Beginnzeiten, Status ergänzt; keine Preise angegeben); Partys ausgelassen; in andere Häuser hochverlegte Konzerte (Oathbreaker→Kesselhaus, South Arcade→Columbia Theater, J.A.W/Womack "
  },
  {
   "id": "so36",
@@ -668,8 +742,9 @@
   "ort": "Berlin",
   "url": "https://www.so36.com",
   "tier": "A",
-  "last": "2026-12-03",
-  "note": "Ersatz/Ergänzung: https://www.so36.com/tickets | Lauf 03.12.2026: Übersicht ohne Uhrzeiten/Preise"
+  "last": "2026-12-07",
+  "note": "Ersatz/Ergänzung: https://www.so36.com/tickets | Lauf 07.12.2026: Startseite listet Termine ohne Uhrzeiten; Einzelseiten nicht abgerufen. Partys, Roller Disco, Bingo, Flohmarkt, Kinderkonzert und Termine an anderen Orten ausgelassen",
+  "count": 67
  },
  {
   "id": "huxleys",
@@ -678,8 +753,9 @@
   "ort": "Berlin",
   "url": "https://huxleysneuewelt.de/events",
   "tier": "A",
-  "last": "2026-12-03",
-  "note": "Lauf 03.12.2026: Übersicht ohne Preise"
+  "last": "2026-12-07",
+  "note": "Lauf 07.12.2026: Programm von huxleysneuewelt.de/events gelesen (Beginnzeiten, Status ergänzt, Lücke März/April geschlossen; keine Preise angegeben); Partys sowie in andere Häuser verlegte Shows (XWAVE→Hole44, ZATE→BiNuu, Wilco→Tempodrom",
+  "count": 99
  },
  {
   "id": "centralkomitee",
@@ -688,8 +764,9 @@
   "ort": "St. Georg",
   "url": "https://tickets.centralkomitee.de/tickets",
   "tier": "A",
-  "last": "2026-12-03",
-  "note": "Ersatz/Ergänzung: https://tickets.centralkomitee.de/sitemap.xml | Lauf 03.12.2026: Ticketshop nur per JS; Termine aus Sitemap des Ticketshops (Produkt-URLs mit Datum) + Songkick/hamburg-tourism; Uhrzeiten nur teilweise, keine Preise/Ausverkauft-/Zusatzshow-Markierungen (Detailseiten wegen WebFetch-Limi"
+  "last": "2026-12-07",
+  "note": "Ersatz/Ergänzung: https://tickets.centralkomitee.de/sitemap.xml | Lauf 07.12.2026: Teilergebnis: Ticketshop tickets.centralkomitee.de nur per JavaScript (Liste und Detailseiten leer); Termine aus sitemap.xml (Stand 03.12.2026, Datum/Titel/Spielort aus Produkt-URL), daher ohne Uhrzeit, Preis und Markier",
+  "count": 152
  },
  {
   "id": "kammerspiele",
@@ -698,8 +775,9 @@
   "ort": "Rotherbaum",
   "url": "https://hamburger-kammerspiele.de/karten/",
   "tier": "A",
-  "last": "2026-12-03",
-  "note": "Lauf 03.12.2026: Jeder Termin trägt im Seitentext das Label 'AUSVERKAUFT IN KÜRZE BUCHBAR' (offenbar Template-Text, nicht unterscheidbar) – Status daher nicht übernommen; Die drei ??? Kids ausgelassen"
+  "last": "2026-12-07",
+  "note": "Lauf 07.12.2026: Räume auf der Kartenseite nicht je Termin angegeben; Label „AUSVERKAUFT IN KÜRZE BUCHBAR“ bei allen Terminen identisch (Template), daher kein Status übernommen; Die drei ??? Kids ausgelassen; url = Ticket-Link je Termin.",
+  "count": 114
  },
  {
   "id": "festival-reeperbahn",
@@ -708,8 +786,9 @@
   "ort": "St. Pauli",
   "url": "https://www.reeperbahnfestival.com/",
   "tier": "A",
-  "last": "2026-12-03",
-  "note": "Ersatz/Ergänzung: https://www.hamburg.de/kultur/festival/reeperbahn-festival-402628 | Lauf 03.12.2026: reeperbahnfestival.com nicht abrufbar (robots.txt unreachable); Datum 15.-18.09.2027 von hamburg.de (bestätigt durch festivalhopper.de)"
+  "last": "2026-12-07",
+  "note": "Ersatz/Ergänzung: https://www.hamburg.de/kultur/festival/reeperbahn-festival-402628 | Lauf 07.12.2026: reeperbahnfestival.com nicht abrufbar (robots.txt unreachable); Datum von hamburg.de",
+  "count": 1
  },
  {
   "id": "festival-elbjazz",
@@ -718,8 +797,9 @@
   "ort": "Steinwerder",
   "url": "https://www.elbjazz.de/",
   "tier": "A",
-  "last": "2026-12-03",
-  "note": "Lauf 03.12.2026: Nur 'Hamburger Hafen' als Ort genannt, keine Bühnen; Seitentitel enthält widersprüchlich auch 2026-Datum"
+  "last": "2026-12-07",
+  "note": "Lauf 07.12.2026: Nur 'Hamburger Hafen' als Ort genannt; Seitentitel nennt widersprüchlich noch 2026-Datum",
+  "count": 1
  },
  {
   "id": "festival-dockville",
@@ -728,8 +808,9 @@
   "ort": "Wilhelmsburg",
   "url": "https://msdockville.de/",
   "tier": "A",
-  "last": "2026-12-03",
-  "note": "Lauf 03.12.2026: Nur 'Hamburg-Wilhelmsburg' als Ort genannt"
+  "last": "2026-12-07",
+  "note": "Lauf 03.12.2026: Nur 'Hamburg-Wilhelmsburg' als Ort genannt",
+  "count": 1
  },
  {
   "id": "festival-harbourfront",
@@ -738,8 +819,9 @@
   "ort": "Hamburg",
   "url": "https://www.harbourfront-hamburg.com/",
   "tier": "A",
-  "last": "2026-12-03",
-  "note": "Lauf 03.12.2026: Festivaltermine 2027 noch nicht veröffentlicht; nur 2 Specials"
+  "last": "2026-12-07",
+  "note": "Lauf 07.12.2026: Festivaltermine 2027 noch nicht veröffentlicht; nur 2 Specials",
+  "count": 2
  },
  {
   "id": "st-katharinen",
@@ -748,7 +830,9 @@
   "ort": "Hamburg",
   "url": "https://www.katharinen-hamburg.de/aktuelles/veranstaltungen/kirchenmusik/",
   "tier": "A",
-  "last": "2026-12-03"
+  "last": "2026-12-07",
+  "count": 8,
+  "note": "Lauf 07.12.2026: Gottesdienste und Orgelmusik zur Mittagszeit ausgelassen; Einzelpreise nicht genannt (Preisgruppen 12–48 €)"
  },
  {
   "id": "bi-0",
@@ -757,8 +841,9 @@
   "ort": "Bielefeld",
   "url": "https://www.stadthalle-bielefeld.de/fuer-besucher/veranstaltungen",
   "tier": "A",
-  "last": "2026-12-03",
-  "note": "Lauf 03.12.2026: Liste ohne Uhrzeiten; Zeiten nur bei einzeln geprüften Detailseiten ergänzt. Kongresse/Messen/Börsen/Flohmärkte/Musicals/Kinder/Sport ausgeschlossen."
+  "last": "2026-12-07",
+  "note": "Lauf 07.12.2026: Teilergebnis: 15 Events (ab 03.11.2027) ohne Uhrzeit, Abruf-Limit des Fetch-Dienstes erreicht; unklarer Eintrag 23.11.2027 (Titel/Link widersprüchlich) ausgelassen",
+  "count": 83
  },
  {
   "id": "bi-1",
@@ -767,8 +852,9 @@
   "ort": "Bielefeld",
   "url": "https://www.buo-bielefeld.de/rudolf-oetker-halle/kalender",
   "tier": "A",
-  "last": "2026-12-03",
-  "note": "Ersatz/Ergänzung: https://www.buo-bielefeld.de/rudolf-oetker-halle/aktuelle-spielzeit/programmuebersicht | Lauf 03.12.2026: Teilergebnis: Kalender zeigt nur Dez. 2026, 'Mehr laden'-URL nicht abrufbar (zu lang/cHash). Ergänzt aus Programmübersicht, Detailseiten, Songkick, mvp.de; Gastspiele 2027 evtl. unvollständig."
+  "last": "2026-12-07",
+  "note": "Ersatz/Ergänzung: https://www.buo-bielefeld.de/rudolf-oetker-halle/aktuelle-spielzeit/programmuebersicht | Lauf 07.12.2026: Teilergebnis: Kalender zeigt nur bis 01.01.2027, 'Mehr laden'-URL zu lang für Abruf; spätere Termine aus Programmübersicht/Reihenseiten + Detailseiten (externe Fremd-Gastspiele ab 2027 evtl. unvollständig)",
+  "count": 45
  },
  {
   "id": "bi-2",
@@ -777,7 +863,9 @@
   "ort": "Bielefeld",
   "url": "https://www.songkick.com/venues/29661-lokschuppen/calendar",
   "tier": "A",
-  "last": "2026-12-03"
+  "last": "2026-12-07",
+  "count": 97,
+  "note": "Lauf 07.12.2026: Teilergebnis: Website-Terminliste (/event/?tickets=1&mode=rows) gelesen; Uhrzeiten/Preise dort nur vereinzelt angegeben, Detailseiten wegen Abruflimit nicht gelesen; Partys/DJ/Kinder/Musicals/Rudelsingen ausgelassen"
  },
  {
   "id": "bi-3",
@@ -786,7 +874,9 @@
   "ort": "Bielefeld",
   "url": "https://www.songkick.com/venues/2011354-forum-bielefeld/calendar",
   "tier": "A",
-  "last": "2026-12-03"
+  "last": "2026-12-07",
+  "count": 33,
+  "note": "Lauf 07.12.2026: Teilergebnis: Startseite + Kategorien Konzerte/Lesungen gelesen; Website nennt in Übersichten keine Uhrzeiten/Preise, Detailseiten wegen Abruflimit nicht gelesen; Partys/DJ/Wrestling ausgelassen"
  },
  {
   "id": "bi-4",
@@ -795,7 +885,9 @@
   "ort": "Bielefeld",
   "url": "https://www.songkick.com/venues/198203-bunker-ulmenwall/calendar",
   "tier": "A",
-  "last": "2026-12-03"
+  "last": "2026-12-07",
+  "count": 19,
+  "note": "Lauf 07.12.2026: Teilergebnis: Konzert-Kategorie (2 Seiten) gelesen; Übersichten ohne Uhrzeiten/Preise, Detailseiten wegen Abruflimit nicht gelesen; Elektro-/Room-of-Partys und Jugendprogramm ausgelassen"
  },
  {
   "id": "bi-5",
@@ -804,7 +896,9 @@
   "ort": "Bielefeld",
   "url": "https://www.songkick.com/venues/198168-movie/calendar",
   "tier": "A",
-  "last": "2026-12-03"
+  "last": "2026-12-07",
+  "count": 6,
+  "note": "Lauf 07.12.2026: Songkick (Cache-Stand 01.12.2026); eigene Website movie-bielefeld.de geprüft: enthält keine Terminliste (nur Event-Café-Vermietung), daher keine Uhrzeiten/Preise ergänzbar"
  },
  {
   "id": "bi-6",
@@ -813,7 +907,9 @@
   "ort": "Bielefeld",
   "url": "https://www.songkick.com/venues/1800603-nr-z-p/calendar",
   "tier": "A",
-  "last": "2026-12-03"
+  "last": "2026-12-07",
+  "count": 5,
+  "note": "Lauf 07.12.2026: Programmseite nrzp.de/programm gelesen (Stand 03.12.2026, ohne Preise); Partys/Kreativ/Tanztreff/Ping Pong ausgelassen; 16.01. nur laut Songkick"
  },
  {
   "id": "bi-7",
@@ -822,8 +918,9 @@
   "ort": "Bielefeld",
   "url": "https://kunsthalle-bielefeld.de/programm/ausstellungen/",
   "tier": "A",
-  "last": "2026-12-03",
-  "note": "Lauf 03.12.2026: Nur eine Ausstellung gelistet (auch unter ?vorschau)"
+  "last": "2026-12-07",
+  "note": "Ersatz/Ergänzung: https://kunsthalle-bielefeld.de/en/ | Lauf 07.12.2026: Deutsche Übersichtsseite (auch ?vorschau) gelesen: zeigt nur laufende Ausstellung, Vorschau nicht im Seitentext; kommende Ausstellungen aus früherem Lauf (englische Seite/Detailseiten) beibehalten",
+  "count": 3
  },
  {
   "id": "literaturhaus",
@@ -832,7 +929,8 @@
   "ort": "Uhlenhorst",
   "url": "https://www.literaturhaus-hamburg.de/programm",
   "tier": "A",
-  "last": "2026-12-03",
-  "note": "Lauf 03.12.2026: Monatsfilter reicht nur bis Feb 2027; Junges Literaturhaus, Workshops, Buchclub ausgelassen"
+  "last": "2026-12-07",
+  "note": "Lauf 07.12.2026: Monatsfilter reicht nur bis Feb 2027; Junges Literaturhaus, Workshops, Buchclub ausgelassen",
+  "count": 11
  }
 ]

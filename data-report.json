@@ -1,42 +1,33 @@
 {
- "run": "2026-12-03",
- "note": "Donnerstagslauf mit Voll-Scan von 81 Quellen (alle Venue-Seiten diesmal lesbar, u. a. komplette Elbphilharmonie/Laeiszhalle-, Thalia-, Schauspielhaus- und Kammerspiele-Spielpläne); 328 neue Termine, Abdeckung vom 22.11. übernommen.",
- "total": 4730,
- "added": 328,
- "changed": 2932,
- "removed": 93,
- "unconfirmed": 519,
- "cancelled": 79,
- "missingTime": 1003,
- "timesAdded": 98,
+ "run": "2026-12-07",
+ "note": "Montagslauf mit Scan von 82 Quellen; 198 neue Termine (Hamburg 123, Bielefeld 47, Berlin 13, Köln 11, Speckgürtel 4); Abdeckungs-Stichprobe nicht möglich (rausgegangen.de nicht abrufbar), Wert vom 22.11. übernommen.",
+ "total": 4751,
+ "added": 198,
+ "changed": 2073,
+ "removed": 177,
+ "unconfirmed": 321,
+ "cancelled": 68,
+ "missingTime": 901,
+ "timesAdded": 80,
  "sourcesFailed": [
   "Ticketmaster (Connector nicht verbunden)",
-  "Centralkomitee (Ticketshop nur per JavaScript – Termine aus der Sitemap, Titel aus URL abgeleitet, kaum Uhrzeiten/Preise/Ausverkauft-Markierungen)",
-  "Rudolf-Oetker-Halle Bielefeld (Kalender nur Dezember lesbar – ergänzt über Programmübersicht/Songkick, Gastspiele 2027 evtl. unvollständig)",
-  "mvp.de (nur 03.–10.12.2026 gelesen), Eventim (Einzelseiten teils Serverfehler), hamburg.de (Kalender-Widget nicht lesbar)",
-  "Sporthalle Hamburg und Inselpark Arena (eigene Seiten gesperrt – Ersatz Songkick, ohne Uhrzeiten)",
-  "Barclays Arena (Eventseite nur JS – PDF-Kalender genutzt), Grünspan (eigene Seite nur 12 Termine – ergänzt über Funke Ticket)",
-  "Uebel & Gefährlich (nur Startseitenliste gelesen, evtl. unvollständig); Molotow und Mojo nennen nur Einlass (keine Beginnzeit)",
-  "Kampnagel (Kalender nur bis 27.02.2027), Literaturhaus (nur bis Feb. 2027), Staatsoper (Spielzeit 27/28 noch nicht veröffentlicht)",
-  "Kunstverein (Website nicht lesbar – Ersatz e-flux)",
-  "B-Quellen nicht abrufbar: rausgegangen.de, resonanzraum, Polittbüro, NDR (ndr.de gesperrt); Reservix ohne verwertbare Termine",
-  "Uhrzeiten-Nachtrag: Centralkomitee-Detailseiten nur per JS, Songkick/Molotow/Mojo ohne Beginnzeit – nur 21 von 150 ergänzt",
-  "Neue Spielorte ohne Koordinaten (Nominatim nicht abgefragt)"
+  "Coverage-Stichprobe: rausgegangen.de antwortet mit Client-Fehler (Abdeckung vom 22.11. übernommen)",
+  "Centralkomitee (Ticketshop nur per JavaScript – Termine aus Sitemap, ohne Uhrzeiten/Preise/Ausverkauft-Markierungen)",
+  "Rudolf-Oetker-Halle Bielefeld (Kalender nur bis 01.01.2027 lesbar – ergänzt über Programmübersicht, Gastspiele 2027 evtl. unvollständig)",
+  "Sporthalle Hamburg (Clipper-Seite robots-gesperrt, Songkick nur Stand 25.09.) und Festsaal Kreuzberg (Programm nur per JS, Songkick-Ersatz)",
+  "Trabrennbahn Bahrenfeld: kj.de nicht abrufbar (robots.txt), keine Termine 2027 belegt",
+  "B-Quellen nicht abrufbar: Polittbüro und resonanzraum (robots.txt nicht erreichbar), NDR (ndr.de gesperrt), hamburg.de-Kalender-Widget nur per JS",
+  "mvp.de/Eventim nur teilweise gelesen (mvp 10 von ~41 Seiten, ohne Uhrzeiten; Eventim nur Seite 1 mit Datum)",
+  "Kampnagel und Literaturhaus veröffentlichen nur bis Feb. 2027; Staatsoper-Spielzeit 27/28 noch nicht veröffentlicht",
+  "Mehrere Seiten (u. a. Logo, Uebel & Gefährlich, Molotow, Songkick, Ernst Deutsch Theater, Schmidt) nur als Cache-Kopien von Ende Nov./Anfang Dez. geliefert",
+  "Zwischenzeitlich WebFetch-Stundenlimit erreicht – Kammerspiele, Fabrik, Berlin- und Bielefeld-Websites in zweitem Anlauf gelesen"
  ],
- "sourcesDropped": [
-  "Lokschuppen (81 → 23 bestätigt)",
-  "Rudolf-Oetker-Halle (78 → 56 bestätigt)",
-  "Schmidtchen (76 → 52 bestätigt)",
-  "Hamburger Kunsthalle (43 → 16 bestätigt)",
-  "Kulturwerk am See (TriBühne) (33 → 23 bestätigt)",
-  "Forum Bielefeld (27 → 11 bestätigt)",
-  "Nica Jazz Club (21 → 8 bestätigt)"
- ],
+ "sourcesDropped": [],
  "coverage": {
   "sample": 77,
   "found": 53,
   "rate": 69,
-  "source": "rausgegangen.de (Zufallsstichprobe vom 22.11.2026 – donnerstags übernommen)",
+  "source": "rausgegangen.de (Zufallsstichprobe vom 22.11.2026 – Stichprobe am 07.12. nicht möglich, rausgegangen.de antwortet mit Client-Fehler)",
   "byCat": {
    "Konzerte & Musik": [
     35,
@@ -80,18 +71,8 @@
  },
  "presaleSoon": [
   {
-   "id": "2027-10-19-laeiszhalle-gr-david-garrett-immortal-classic-tour",
-   "title": "David Garrett »Immortal Classic Tour«",
-   "presale": "2026-12-04"
-  },
-  {
-   "id": "2027-05-21-groe-freiheit-tonbandgerat",
-   "title": "Tonbandgerät",
-   "presale": "2026-12-05"
-  },
-  {
    "id": "2027-04-25-laeiszhalle-gr-orchester-91-fanny-fheodoroff-eman",
-   "title": "Orchester'91 / Fanny Fheodoroff / Emanuel Dantscher",
+   "title": "Orchester’91 / Fanny Fheodoroff / Emanuel Dantscher",
    "presale": "2026-12-11"
   }
  ]
