@@ -453,9 +453,9 @@
   "ort": "Uhlenhorst",
   "url": "https://www.ernst-deutsch-theater.de/spielplan",
   "tier": "A",
-  "last": "2026-12-07",
-  "note": "Lauf 07.12.2026: Monatsansichten teils veraltet (Cache); ergänzt über /programm und Detailseiten",
-  "count": 68
+  "last": "2026-12-09",
+  "note": "Seit 09.12.2026 mit allen Vorstellungen der Eigenproduktionen (ohne Kinder-/Familienstücke und Musicals); Monatsansichten des Spielplans inkl. cHash-Links",
+  "count": 170
  },
  {
   "id": "schmidt",
