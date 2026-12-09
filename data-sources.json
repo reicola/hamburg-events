@@ -932,5 +932,16 @@
   "last": "2026-12-07",
   "note": "Lauf 07.12.2026: Monatsfilter reicht nur bis Feb 2027; Junges Literaturhaus, Workshops, Buchclub ausgelassen",
   "count": 11
+ },
+ {
+  "id": "freilichtbuehne-kalkberg",
+  "name": "Freilichtbühne am Kalkberg (Bad Segeberg)",
+  "type": "Spielort",
+  "ort": "Bad Segeberg",
+  "url": "https://www.hamburg-tourism.de/sehen-erleben/veranstaltungen/veranstaltungsorte/freilichtbuehne-am-kalkberg/",
+  "tier": "A",
+  "last": "2026-12-09",
+  "note": "Konzerte/Shows über hamburg-tourism.de; Karl-May-Spiele über karl-may-spiele.de als ein Eintrag mit Ende, ohne Kinderfest",
+  "count": 6
  }
 ]

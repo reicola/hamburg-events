@@ -1054,5 +1054,19 @@
   "district": "",
   "group": "",
   "aliases": []
+ },
+ {
+  "name": "Freilichtbühne am Kalkberg",
+  "ort": "Bad Segeberg",
+  "district": "",
+  "group": "",
+  "aliases": [
+   "Kalkberg",
+   "Karl-May-Spiele",
+   "Freilichtbühne Bad Segeberg"
+  ],
+  "lat": 53.93521,
+  "lon": 10.31794,
+  "address": "Am Kalkberg, 23795 Bad Segeberg"
  }
 ]
