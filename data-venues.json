@@ -1068,5 +1068,69 @@
   "lat": 53.93521,
   "lon": 10.31794,
   "address": "Am Kalkberg, 23795 Bad Segeberg"
+ },
+ {
+  "name": "Rolf-Liebermann-Studio",
+  "ort": "Hamburg",
+  "district": "",
+  "group": "",
+  "aliases": []
+ },
+ {
+  "name": "Christianskirche Ottensen",
+  "ort": "Hamburg",
+  "district": "Ottensen",
+  "group": "",
+  "aliases": []
+ },
+ {
+  "name": "Studio Eins",
+  "ort": "Hamburg",
+  "district": "",
+  "group": "",
+  "aliases": []
+ },
+ {
+  "name": "Musikpavillon Planten un Blomen",
+  "ort": "Hamburg",
+  "district": "",
+  "group": "",
+  "aliases": []
+ },
+ {
+  "name": "Trabrennbahn Bahrenfeld",
+  "ort": "Hamburg",
+  "district": "Bahrenfeld",
+  "group": "",
+  "aliases": [],
+  "address": "Luruper Chaussee 30, 22761 Hamburg"
+ },
+ {
+  "name": "Fabrique im Gängeviertel",
+  "ort": "Hamburg",
+  "district": "Neustadt",
+  "group": "",
+  "aliases": []
+ },
+ {
+  "name": "Theater Neue Flora",
+  "ort": "Hamburg",
+  "district": "",
+  "group": "",
+  "aliases": []
+ },
+ {
+  "name": "Schanzenzelt",
+  "ort": "Hamburg",
+  "district": "",
+  "group": "",
+  "aliases": []
+ },
+ {
+  "name": "Kirche St. Wilhadi",
+  "ort": "Stade",
+  "district": "",
+  "group": "",
+  "aliases": []
  }
 ]
