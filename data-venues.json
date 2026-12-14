@@ -1132,5 +1132,13 @@
   "district": "",
   "group": "",
   "aliases": []
+ },
+ {
+  "name": "Harbour Front (diverse Spielorte)",
+  "ort": "Hamburg",
+  "district": "Hamburg",
+  "group": "",
+  "aliases": [],
+  "address": "diverse Spielorte"
  }
 ]

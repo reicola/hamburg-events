@@ -1,39 +1,43 @@
 {
- "run": "2026-12-10",
- "note": "Donnerstagslauf mit 82 erfolgreich gelesenen Quellen; 242 neue Termine (Hamburg 208, Berlin 14, Bielefeld 11, Köln 5, Speckgürtel 4); 88 vergangene, 16 ausgeschlossene und 30 doppelte Einträge entfernt.",
- "total": 4974,
- "added": 242,
- "changed": 778,
- "removed": 134,
- "unconfirmed": 280,
- "cancelled": 72,
- "missingTime": 988,
- "timesAdded": 41,
+ "run": "2026-12-14",
+ "note": "Montagslauf mit 81 gelesenen Quellen; 142 neue Termine (Hamburg 109, Berlin 17, Köln 11, Bielefeld 4, Wedel 1); 195 vergangene und 6 seit 3 Wochen unbestätigte Einträge entfernt; Abdeckungs-Stichprobe nicht möglich.",
+ "total": 4915,
+ "added": 142,
+ "changed": 569,
+ "removed": 201,
+ "unconfirmed": 852,
+ "cancelled": 70,
+ "missingTime": 959,
+ "timesAdded": 14,
  "sourcesFailed": [
   "Ticketmaster (Connector nicht verbunden)",
-  "Eventim: robots.txt/Detailseiten nicht lesbar – keine Termine",
-  "Polittbüro: robots.txt nicht lesbar, keine Programmseite gefunden",
-  "MARKK: Ausstellungsseiten mit Serverfehler – nur Vorschau gelesen",
-  "Reeperbahn Festival: reeperbahnfestival.com nicht lesbar – Termin 2027 über festivalhopper.de",
-  "Centralkomitee: Ticketshop nur per JavaScript – Termine aus Sitemap, neue Titel aus Ticket-URL, ohne Uhrzeiten/Status",
-  "Rudolf-Oetker-Halle Bielefeld: Kalender nur bis 08.01.2027 lesbar, Gastspiele 2027 evtl. unvollständig",
-  "Sporthalle Hamburg: Clipper-Seite robots-gesperrt – nur Songkick",
-  "Kunstverein: Website nur per JavaScript – Ersatz hamburg-tourism.de/e-flux",
-  "hamburg-tourism.de und hamburg.de: Kalender nur per JavaScript – Ersatz über Einzel-/Highlightseiten",
-  "resonanzraum.net nicht erreichbar – ersetzt durch resonanzraum.club/programm",
-  "Schmidt/Tivoli und St. Pauli Theater: Spielplan nur per JavaScript – über A–Z-Liste/Detailseiten gelesen, teils Cache-Kopien",
-  "Songkick-Kalender teils nur als Cache-Kopien (06.11.–09.12.)",
-  "Nominatim (Koordinaten) per robots.txt gesperrt – 9 neue Spielorte ohne lat/lon",
-  "Abdeckungs-Stichprobe nur montags – Wert vom 22.11. übernommen"
+  "rausgegangen.de: Client-Fehler bei allen Abrufen – keine Abdeckungs-Stichprobe möglich (Wert vom 22.11. übernommen)",
+  "Eventim: gesperrt (robots.txt nicht erreichbar)",
+  "Polittbüro: polittbuero.de nicht abrufbar, kein Ersatz gefunden",
+  "hamburg-tourism.de / hamburg.de: Kalender nur per JavaScript/Widget",
+  "Schloss Reinbek: Kalender lädt dynamisch – ersetzt durch hamburg-tourism.de-Venueseite",
+  "Centralkomitee: Ticketshop nur per JavaScript – Termine aus Sitemap, ohne Status/Preise",
+  "Rudolf-Oetker-Halle Bielefeld: Kalender nur bis 14.01.2027 lesbar",
+  "Sporthalle Hamburg: Clipper-Seite gesperrt – nur Songkick-Kopie vom 25.09.",
+  "Barclays Arena: nur erste 12 Events direkt lesbar, Rest über Songkick",
+  "Thalia Theater: Terminseite ohne Monatsfilter – Termine aus Stückseiten (Sitemap)",
+  "Grünspan: nur Termine bis 06.02.2027 lesbar (Nachladen per JavaScript)",
+  "Kunstverein: Website nur per JavaScript – Ersatz e-flux",
+  "Songkick/mvp.de: teils nur Cache-Kopien (Okt.–Dez.)",
+  "Harbour Front Literaturfestival: neuer Spielort ohne Koordinaten"
  ],
  "sourcesDropped": [
-  "Rudolf-Oetker-Halle Bielefeld (51 → 33 bestätigte Termine; Kalender nur bis 08.01.2027 lesbar)"
+  "Barclays Arena (107 → 61 Termine; Website zeigt nur 12, Rest Songkick)",
+  "Stadeum Stade (89 → 51; Hauptliste nur bis 08.02.2027)",
+  "Kampnagel (67 → 14; Kalender nur bis 27.02.2027)",
+  "Rudolf-Oetker-Halle Bielefeld (33 → 12; Kalender nur bis 14.01.2027)",
+  "mvp.de (186 → 50; Liste nur bis 31.12.2026)"
  ],
  "coverage": {
   "sample": 77,
   "found": 53,
   "rate": 69,
-  "source": "rausgegangen.de (Zufallsstichprobe vom 22.11.2026 – Stichprobe am 07.12. nicht möglich, rausgegangen.de antwortet mit Client-Fehler)",
+  "source": "rausgegangen.de (Zufallsstichprobe vom 22.11.2026 – Stichprobe am 14.12. nicht möglich, rausgegangen.de antwortet mit Client-Fehler)",
   "byCat": {
    "Konzerte & Musik": [
     35,
@@ -75,11 +79,5 @@
    "Hamburger Sprechwerk"
   ]
  },
- "presaleSoon": [
-  {
-   "id": "2027-04-25-laeiszhalle-gr-orchester-91-fanny-fheodoroff-eman",
-   "title": "Orchester’91 / Fanny Fheodoroff / Emanuel Dantscher",
-   "presale": "2026-12-11"
-  }
- ]
+ "presaleSoon": []
 }
