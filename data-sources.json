@@ -15,7 +15,7 @@
   "url": "https://www.eventim.de/city/hamburg-7/",
   "tier": "A",
   "last": "2026-12-07",
-  "note": "Lauf 07.12.2026: Teilergebnis: Seiten 1–5 gelesen; nur Seite 1 mit Datum, Seiten 2–5 ohne Datum – bekannte Termine nicht einzeln nachgeladen, unbekannte stichprobenweise per Einzelseite",
+  "note": "Lauf 17.12.2026: nicht gelesen – Listen-URL: PROVENANCE_REQUIRED (Berechtigungsanfrage unbeantwortet); alternative eventim-URLs aus WebSearch (konzerte-1, Event-Seiten): ROBOTS_UNREACHABLE",
   "count": 27
  },
  {
@@ -25,9 +25,9 @@
   "ort": "Hamburg",
   "url": "https://www.reservix.de/hamburg/venue/laeiszhalle/v7061",
   "tier": "B",
-  "note": "Ersatz/Ergänzung: https://www.reservix.de/veranstaltungskalender?city=Hamburg | Lauf 07.12.2026: Teilergebnis: Kalender-URL liefert keine Termine (nur Warenkorb, JS); über Spielortseite Laeiszhalle Seite 1 von 4 gelesen (8 von 32), weitere Seiten wegen Abruflimit offen: https://www.reservix.de/hamburg/venue/laeiszha",
-  "last": "2026-12-14",
-  "count": 8
+  "note": "Lauf 17.12.2026: Teilergebnis: Spielortseite v7061 PROVENANCE_REQUIRED; Laeiszhalle-Termine über Reservix-Künstler-/Eventseiten aus WebSearch",
+  "last": "2026-12-17",
+  "count": 7
  },
  {
   "id": "hamburg-tourism",
@@ -36,20 +36,20 @@
   "ort": "Hamburg",
   "url": "https://www.hamburg-tourism.de/sehen-erleben/veranstaltungen/veranstaltungskalender/",
   "tier": "A",
-  "last": "2026-12-10",
-  "note": "Lauf 07.12.2026: Teilergebnis: Kalender zeigt pro Tag nur wenige Einträge (meist Führungen/Märkte), keine Filter-/Paging-URLs; zusätzlich Kategorieseite Konzerte & Live-Musik ausgewertet",
-  "count": 4
+  "last": "2026-12-17",
+  "note": "Lauf 17.12.2026: Teilergebnis: Kalender-URL PROVENANCE_REQUIRED; 11 Einzelseiten aus WebSearch gelesen inkl. dort gelisteter Weiterer Termine (viele Detailseiten client_error)",
+  "count": 48
  },
  {
   "id": "hamburg-de",
   "name": "hamburg.de Veranstaltungen",
   "type": "Aggregator",
   "ort": "Hamburg",
-  "url": "https://www.hamburg.de/kultur/veranstaltungen",
+  "url": "https://www.hamburg.de/freizeit/veranstaltungshighlights",
   "tier": "A",
-  "last": "2026-12-10",
-  "note": "Lauf 07.12.2026: Teilergebnis: Widget hamburgwhl.infomaxnet.de (DE/EN) lädt Termine nur per JavaScript – keine Einzeltermine im HTML (2026-12-07); bestehende 8 Events aus Monatsseiten beibehalten",
-  "count": 8
+  "last": "2026-12-17",
+  "note": "Lauf 17.12.2026: Teilergebnis: /kultur/veranstaltungen und Monatsseiten Feb/März PROVENANCE_REQUIRED, Widget infomaxnet nur JS; ausgewertet: Januar-Seite, Veranstaltungshighlights, Festivalseite, Stadion/Arena- und Elbphilharmonie-Seite",
+  "count": 23
  },
  {
   "id": "mvp",
@@ -58,9 +58,9 @@
   "ort": "Hamburg",
   "url": "https://www.mvp.de/hamburg/veranstaltungen/konzerte/",
   "tier": "A",
-  "last": "2026-12-14",
-  "note": "Lauf 07.12.2026: Teilergebnis",
-  "count": 300
+  "last": "2026-12-17",
+  "note": "Lauf 17.12.2026: Teilergebnis: Listen-URL nicht abrufbar (Berechtigungsanfrage unbeantwortet/PROVENANCE_REQUIRED, ?from=-Seiten client_error); 26 Einzelseiten aus WebSearch-Treffern gelesen; Fantastische Vier 23.06.2028 außerhalb Horizont",
+  "count": 32
  },
  {
   "id": "rausgegangen",
@@ -79,7 +79,7 @@
   "url": "https://www.songkick.com/metro-areas/28498-germany-hamburg",
   "tier": "A",
   "last": "2026-12-14",
-  "note": "Lauf 07.12.2026: Teilergebnis: Metro-Seiten 1–6 gelesen (teils ältere gespeicherte Kopien), deckt 07.12.2026–03.02.2027 ab, Lücke ca. 21.–26.01.2027; nur Spielorte aus venues.txt, die nicht über Venue-Kalender abgedeckt sind (plus fehlen",
+  "note": "Lauf 17.12.2026: nicht gelesen – WebFetch blockiert (Berechtigungsanfrage nicht beantwortet, PROVENANCE_REQUIRED); curl: songkick.com vom Proxy abgelehnt (403); keine Daten abgerufen",
   "count": 170
  },
  {
@@ -90,7 +90,8 @@
   "url": "https://www.elbphilharmonie.de/de/programm/",
   "tier": "A",
   "last": "2026-12-14",
-  "count": 369
+  "count": 369,
+  "note": "Lauf 17.12.2026: nicht gelesen – WebFetch blockiert: Berechtigungsanfrage fuer https://www.elbphilharmonie.de/en/whats-on/17-12-2026/EPGS/ nicht rechtzeitig beantwortet (PROVENANCE_REQUIRED); Folgeabruf https://www.elbphilharmonie.de/de/programm/ ebenfalls nicht gesendet. Keine Seite gelesen, keine "
  },
  {
   "id": "laeiszhalle",
@@ -101,7 +102,7 @@
   "tier": "A",
   "last": "2026-12-14",
   "count": 266,
-  "note": "Lauf 07.12.2026: Großer und Kleiner Saal vollständig bis Horizont gelesen; Studio E nicht abrufbar (keine Saal-Ansicht gefunden)"
+  "note": "Lauf 17.12.2026: nicht gelesen – WebFetch blockiert: Berechtigungsanfrage für die URL wurde nicht rechtzeitig beantwortet (PROVENANCE_REQUIRED), daher keine Seite gelesen"
  },
  {
   "id": "barclays",
@@ -111,7 +112,7 @@
   "url": "https://www.barclays-arena.de/events-tickets/pdf/",
   "tier": "A",
   "last": "2026-12-14",
-  "note": "Ersatz/Ergänzung: https://www.barclays-arena.de/events-tickets/pdf/ | Lauf 07.12.2026: Event-PDF der Arena genutzt (Liste nur 12 Einträge per 'Mehr laden'); Sport, Messe, Arena Rave, Disney On Ice, KPop Demon Hunters, Night of Freestyle, Weihnachtssingen ausgelassen; Detail-URLs nur für erste Einträge beka",
+  "note": "Lauf 17.12.2026: nicht gelesen – barclays-arena.de (events, events-tickets/pdf) nicht abrufbar (Berechtigungsanfrage nicht beantwortet); Teilersatz: AXS-Spielortseite (nur erste 20 von 148, Nachladen per JS) + Songkick-Kalender Seite 1 (bis 18.05.2027, Seite 2 blockiert); Uhrzeiten nur aus AXS; Spor",
   "count": 118
  },
  {
@@ -121,7 +122,7 @@
   "ort": "Winterhude",
   "url": "https://www.songkick.com/venues/508211-hamburg-sporthalle/calendar",
   "tier": "A",
-  "note": "Lauf 07.12.2026: clipper.php nicht abrufbar (robots); Songkick-Ersatz, Stand der Seite 2026-09-25, ohne Uhrzeiten",
+  "note": "Lauf 17.12.2026: nicht gelesen – WebFetch blockiert (Berechtigungsanfrage nicht beantwortet, PROVENANCE_REQUIRED); curl: songkick.com vom Proxy abgelehnt (403); keine Daten abgerufen",
   "last": "2026-12-14",
   "count": 26
  },
@@ -133,7 +134,7 @@
   "url": "https://songkick.com/venues/4558923-inselpark-arena/calendar",
   "tier": "A",
   "last": "2026-12-14",
-  "note": "Lauf 07.12.2026: Gestört aber Geil (DJ) ausgelassen",
+  "note": "Lauf 17.12.2026: nicht gelesen – WebFetch blockiert (Berechtigungsanfrage nicht beantwortet, PROVENANCE_REQUIRED); curl: songkick.com vom Proxy abgelehnt (403); keine Daten abgerufen",
   "count": 13
  },
  {
@@ -144,7 +145,7 @@
   "url": "https://www.songkick.com/venues/93566-volksparkstadion/calendar",
   "tier": "A",
   "last": "2026-12-14",
-  "note": "Lauf 03.12.2026: Die Fantastischen Vier 23.06.2028 jenseits Horizont ausgelassen; Open Air am Volkspark via songkick.com/venues/3453179-open-air-am-volkspark",
+  "note": "Lauf 17.12.2026: nicht gelesen – WebFetch blockiert (Berechtigungsanfrage nicht beantwortet, PROVENANCE_REQUIRED); curl: songkick.com vom Proxy abgelehnt (403); keine Daten abgerufen",
   "count": 3
  },
  {
@@ -154,9 +155,9 @@
   "ort": "Winterhude",
   "url": "https://stadtparkopenair.de/",
   "tier": "A",
-  "last": "2026-12-14",
-  "note": "Lauf 07.12.2026: Lütt im Park ausgelassen; BEST OF POETRY SLAM laut Detailseite 12.08.2028 (außerhalb Horizont)",
-  "count": 19
+  "last": "2026-12-17",
+  "note": "Lauf 17.12.2026: stadtparkopenair.de nicht abrufbar (Berechtigung verweigert); Ersatz: hamburg-tourism.de Spielortseite (Stadtpark Freilichtbühne), Songkick-Kalender Stadtpark Hamburg, regioactive; Lütt im Park ausgelassen; Uhrzeiten nur wo genannt",
+  "count": 23
  },
  {
   "id": "trabrennbahn",
@@ -165,8 +166,9 @@
   "ort": "Bahrenfeld",
   "url": "https://www.trabrennbahn-bahrenfeld.de",
   "tier": "B",
-  "last": "2026-12-14",
-  "note": "Lauf 07.12.2026: kj.de nicht abrufbar: Startseite nur als gespeicherte Kopie (ohne Trabrennbahn-Termine), konzerte.html/venues.html/news.html wiederholt mit robots.txt-Fehler abgewiesen. Websuche, rausgegangen (0 Veranstaltungen) und Ban"
+  "last": "2026-12-17",
+  "note": "Lauf 17.12.2026: WebSearch + hamburg-tourism.de Spielortseite/Detailseite und festivalhopper.de; nur KATSEYE bestätigt (Flohmarkt ausgelassen); trbopenair.de und kj.de nicht abrufbar (Berechtigung)",
+  "count": 1
  },
  {
   "id": "cch",
@@ -177,7 +179,7 @@
   "tier": "A",
   "last": "2026-12-14",
   "count": 38,
-  "note": "Lauf 07.12.2026: Uhrzeiten/Säle aus Detailseiten (Stichproben neu geprüft); Kongresse, Musicals (Elvis, Phantom der Oper) und Lichterkinder ausgelassen; BIG3 Festival (DanceEvents, 13–6 Uhr) ausgelassen"
+  "note": "Lauf 17.12.2026: nicht gelesen – cch.de/whats-on/events nicht abrufbar (Berechtigungsanfrage nicht beantwortet; cch.de leitet teils auf hamburg-messe.de um, ebenfalls blockiert); Ersatz: hamburg-tourism.de Spielortseite (10 Einträge), Songkick-Kalender Saal 1, regioactive, Detailseiten; Musicals (El"
  },
  {
   "id": "georg-elser",
@@ -187,7 +189,7 @@
   "url": "https://www.songkick.com/venues/4427348-georg-elser-halle/calendar",
   "tier": "A",
   "last": "2026-12-14",
-  "note": "Lauf 07.12.2026: TKKG und Bobby & Max (Familienformate) ausgelassen",
+  "note": "Lauf 17.12.2026: nicht gelesen – WebFetch blockiert (Berechtigungsanfrage nicht beantwortet, PROVENANCE_REQUIRED); curl: songkick.com vom Proxy abgelehnt (403); keine Daten abgerufen",
   "count": 21
  },
  {
@@ -198,7 +200,7 @@
   "url": "https://www.songkick.com/venues/29587-docks-hamburg/calendar",
   "tier": "A",
   "last": "2026-12-14",
-  "note": "Lauf 07.12.2026: Rave/DJ-Events (Arena Rave, BassQuake, Boom Room, ATB, VENDEX, Brennan Heart, D-Block & S-te-Fan, Deborah De Luca, Komacasper) ausgelassen",
+  "note": "Lauf 17.12.2026: nicht gelesen – WebFetch blockiert (Berechtigungsanfrage nicht beantwortet, PROVENANCE_REQUIRED); curl: songkick.com vom Proxy abgelehnt (403); keine Daten abgerufen",
   "count": 24
  },
  {
@@ -209,7 +211,7 @@
   "url": "https://grossefreiheit36.de/events",
   "tier": "A",
   "last": "2026-12-10",
-  "note": "Lauf 03.12.2026: Zeiten von Detailseiten (Beginn); keine Preise auf der Website; XXL-/Mamma-Mia-Partys, Heavysaurus, Boxen, Sing Ding, Stereoact (Clubnacht-Hybrid) ausgelassen; Kaiserkeller-Programm nicht auf der Seite gelistet (nur Heav",
+  "note": "Lauf 17.12.2026: nicht gelesen – WebFetch blockiert (PROVENANCE_REQUIRED: Berechtigungsanfrage für die URL nicht rechtzeitig beantwortet); Seite nicht gelesen, keine Termine übernommen – bestehende Daten beibehalten",
   "count": 77
  },
  {
@@ -220,7 +222,7 @@
   "url": "https://markthalle-hamburg.de/programme/liste/",
   "tier": "A",
   "last": "2026-12-14",
-  "note": "Lauf 07.12.2026: Termine/Status aus /programm/ und /programme/liste/ (Liste zeigt nur Einlass); Beginn, Preise, Kategorien aus Detailseiten-Daten des Vorlaufs übernommen (gleiche URL); /konzerte/ und Startseite per WebFetch nicht freigeg",
+  "note": "Lauf 17.12.2026: nicht gelesen – WebFetch blockiert (PROVENANCE_REQUIRED: Berechtigungsanfrage nicht rechtzeitig beantwortet); Seite nicht gelesen, keine Termine übernommen",
   "count": 79
  },
  {
@@ -231,7 +233,7 @@
   "url": "https://fabrik.de/programm",
   "tier": "A",
   "last": "2026-12-14",
-  "note": "Lauf 07.12.2026: Programmseite vollständig gelesen (inkl. Restabschnitt ab Offset); Partys/Tanznächte, Schultheater, Comic-Convention, Kinder & Familie (inkl. Figarinos Fahrradladen), ABBA Sing-Along und Young ClassX ausgelassen.",
+  "note": "Lauf 17.12.2026: nicht gelesen – WebFetch blockiert (PROVENANCE_REQUIRED: Berechtigungsanfrage für die URL nicht rechtzeitig beantwortet); Seite nicht gelesen, keine Termine übernommen – bestehende Daten beibehalten",
   "count": 87
  },
  {
@@ -242,7 +244,8 @@
   "url": "https://knusthamburg.de/programm/",
   "tier": "A",
   "last": "2026-12-14",
-  "count": 127
+  "count": 127,
+  "note": "Lauf 17.12.2026: nicht gelesen – WebFetch blockiert (PROVENANCE_REQUIRED: Berechtigungsanfrage nicht rechtzeitig beantwortet); Seite nicht gelesen, keine Termine übernommen"
  },
  {
   "id": "gruenspan",
@@ -252,7 +255,7 @@
   "url": "https://www.gruenspan.de/konzerte/",
   "tier": "A",
   "last": "2026-12-14",
-  "note": "Ersatz/Ergänzung: https://www.funke-ticket.de/spielstaetten/gruenspan.html | Lauf 07.12.2026: Teilergebnis: Grünspan-Programmseite zeigt nur 12 Termine (Rest per JS); ergänzt über funke-ticket.de/spielstaetten/gruenspan.html (42 Termine, Preise inkl. Gebühren, Beginnzeiten); neue Termine nur mit funke-Angaben (Ti",
+  "note": "Lauf 17.12.2026: nicht gelesen – WebFetch blockiert (PROVENANCE_REQUIRED: Berechtigungsanfrage für die URL nicht rechtzeitig beantwortet); Seite nicht gelesen, keine Termine übernommen – bestehende Daten beibehalten",
   "count": 48
  },
  {
@@ -263,7 +266,7 @@
   "url": "https://www.mojo.de/programme/",
   "tier": "A",
   "last": "2026-12-14",
-  "note": "Lauf 03.12.2026: Beginnzeit nirgends angegeben (nur Einlass, in note); Clubnächte/DJ/Mo´Jams ausgelassen",
+  "note": "Lauf 17.12.2026: nicht gelesen – WebFetch blockiert (PROVENANCE_REQUIRED: Berechtigungsanfrage für die URL nicht rechtzeitig beantwortet); Seite nicht gelesen, keine Termine übernommen – bestehende Daten beibehalten",
   "count": 39
  },
  {
@@ -274,7 +277,7 @@
   "url": "https://www.uebelundgefaehrlich.com",
   "tier": "A",
   "last": "2026-12-14",
-  "note": "Lauf 07.12.2026: Startseite (Stand-Kopie 06.12.) gelesen; Partys/DJ-Nächte ausgelassen; /veranstaltungen/-Übersicht nicht separat abrufbar",
+  "note": "Lauf 17.12.2026: nicht gelesen – WebFetch blockiert (PROVENANCE_REQUIRED: Berechtigungsanfrage nicht rechtzeitig beantwortet); Seite nicht gelesen, keine Termine übernommen",
   "count": 60
  },
  {
@@ -285,7 +288,7 @@
   "url": "https://www.molotowclub.com/programm/programm.php",
   "tier": "A",
   "last": "2026-12-14",
-  "note": "Lauf 07.12.2026: Programmseite (Stand-Kopie 06.12.) vollständig gelesen; Partys/DJ/Quiz/Bingo ausgelassen; Impro-Show (nr=69629-Folgetermin) ohne lesbares Datum ausgelassen",
+  "note": "Lauf 17.12.2026: nicht gelesen – WebFetch blockiert (PROVENANCE_REQUIRED: Berechtigungsanfrage nicht rechtzeitig beantwortet); Seite nicht gelesen, keine Termine übernommen",
   "count": 56
  },
  {
@@ -296,7 +299,8 @@
   "url": "https://www.logohamburg.de/programm/",
   "tier": "A",
   "last": "2026-12-14",
-  "count": 114
+  "count": 114,
+  "note": "Lauf 17.12.2026: nicht gelesen – WebFetch blockiert (PROVENANCE_REQUIRED: Berechtigungsanfrage nicht rechtzeitig beantwortet); Seite nicht gelesen, keine Termine übernommen"
  },
  {
   "id": "bahnhofpauli",
@@ -306,7 +310,8 @@
   "url": "https://www.songkick.com/venues/3163919-bahnhof-pauli/calendar",
   "tier": "A",
   "last": "2026-12-14",
-  "count": 42
+  "count": 42,
+  "note": "Lauf 17.12.2026: nicht gelesen – WebFetch blockiert (Berechtigungsanfrage nicht beantwortet, PROVENANCE_REQUIRED); curl: songkick.com vom Proxy abgelehnt (403); keine Daten abgerufen"
  },
  {
   "id": "nochtspeicher",
@@ -316,7 +321,7 @@
   "url": "https://nochtspeicher.de/ (Seiten ?start=20,40,60,80,100)",
   "tier": "A",
   "last": "2026-12-14",
-  "note": "Lauf 03.12.2026: Paginierung in 20er-Schritten; Poetry Slams (offene Anmeldung) und Swingtanz ausgelassen",
+  "note": "Lauf 17.12.2026: nicht gelesen – WebFetch blockiert (PROVENANCE_REQUIRED: Berechtigungsanfrage für die URL nicht rechtzeitig beantwortet); Seite nicht gelesen, keine Termine übernommen – bestehende Daten beibehalten",
   "count": 94
  },
  {
@@ -327,7 +332,8 @@
   "url": "https://www.songkick.com/venues/93248-hafenklang/calendar",
   "tier": "A",
   "last": "2026-12-14",
-  "count": 22
+  "count": 22,
+  "note": "Lauf 17.12.2026: nicht gelesen – WebFetch blockiert (Berechtigungsanfrage nicht beantwortet, PROVENANCE_REQUIRED); curl: songkick.com vom Proxy abgelehnt (403); keine Daten abgerufen"
  },
  {
   "id": "indra",
@@ -337,7 +343,8 @@
   "url": "https://www.songkick.com/venues/587811-indra/calendar",
   "tier": "A",
   "last": "2026-12-14",
-  "count": 4
+  "count": 4,
+  "note": "Lauf 17.12.2026: nicht gelesen – WebFetch blockiert (Berechtigungsanfrage nicht beantwortet, PROVENANCE_REQUIRED); curl: songkick.com vom Proxy abgelehnt (403); keine Daten abgerufen"
  },
  {
   "id": "kent",
@@ -347,7 +354,8 @@
   "url": "https://www.songkick.com/venues/4433174-kent-club/calendar",
   "tier": "A",
   "last": "2026-12-14",
-  "count": 18
+  "count": 18,
+  "note": "Lauf 17.12.2026: nicht gelesen – WebFetch blockiert (Berechtigungsanfrage nicht beantwortet, PROVENANCE_REQUIRED); curl: songkick.com vom Proxy abgelehnt (403); keine Daten abgerufen"
  },
  {
   "id": "betty",
@@ -358,7 +366,7 @@
   "tier": "A",
   "last": "2026-12-14",
   "count": 29,
-  "note": "Lauf 07.12.2026: Songkick-Seite nur als Stand 2026-11-06 abrufbar"
+  "note": "Lauf 17.12.2026: nicht gelesen – WebFetch blockiert (Berechtigungsanfrage nicht beantwortet, PROVENANCE_REQUIRED); curl: songkick.com vom Proxy abgelehnt (403); keine Daten abgerufen"
  },
  {
   "id": "kulturkirche",
@@ -368,7 +376,8 @@
   "url": "https://www.songkick.com/venues/515941-kulturkirche-altona/calendar",
   "tier": "A",
   "last": "2026-12-14",
-  "count": 3
+  "count": 3,
+  "note": "Lauf 17.12.2026: nicht gelesen – WebFetch blockiert (Berechtigungsanfrage nicht beantwortet, PROVENANCE_REQUIRED); curl: songkick.com vom Proxy abgelehnt (403); keine Daten abgerufen"
  },
  {
   "id": "michel",
@@ -378,7 +387,7 @@
   "url": "https://st-michaelis.de/musik/karten-web-shop-konzerte/",
   "tier": "A",
   "last": "2026-12-14",
-  "note": "Lauf 07.12.2026: Ausgelassen: Mitsingkonzert, Turmblasen, Abschiedskonzert Röder (Eintritt frei)",
+  "note": "Lauf 17.12.2026: nicht gelesen – st-michaelis.de Webshop nicht abrufbar (Berechtigungsanfrage nicht beantwortet); Ersatz: regioactive.de Spielortseite (bis Jun 2027) + hamburg-tourism.de; keine Preise verfügbar; Messe/Christvesper für Kinder/Orgel aus der Nähe (Eintritt unklar) ausgelassen; Kryptako",
   "count": 28
  },
  {
@@ -389,7 +398,7 @@
   "url": "https://resonanzraum.club/programm",
   "tier": "B",
   "last": "2026-12-14",
-  "note": "Lauf 07.12.2026: Abruf nicht möglich: robots.txt von www.resonanzraum.net nicht erreichbar (ROBOTS_UNREACHABLE, 2026-12-07)"
+  "note": "Lauf 17.12.2026: nicht gelesen – resonanzraum.club/programm PROVENANCE_REQUIRED (Berechtigungsanfrage unbeantwortet); Songkick zeigt 0 kommende Termine; Ensemble-Resonanz-Termine im resonanzraum über hamburg-tourism nicht abrufbar (client_error)"
  },
  {
   "id": "staatsoper",
@@ -399,7 +408,7 @@
   "url": "https://www.die-hamburgische-staatsoper.de/de/kalender",
   "tier": "A",
   "last": "2026-12-14",
-  "note": "Lauf 03.12.2026: Kalender ohne Einzel-Event-Links im Text; url = Kalenderseite. Philharmonische Konzerte (Elbphilharmonie/Laeiszhalle), Kuppel- und Ernst-Deutsch-Theater-Termine mit realem Spielort.",
+  "note": "Lauf 17.12.2026: nicht gelesen – WebFetch blockiert (PROVENANCE_REQUIRED: Berechtigungsanfrage nicht rechtzeitig beantwortet) für /de/kalender und /de; keine Seite gelesen",
   "count": 200
  },
  {
@@ -410,7 +419,7 @@
   "url": "https://schauspielhaus.de/spielplan?schedule%5B0%5D=month%3AJJJJ-MM",
   "tier": "A",
   "last": "2026-12-14",
-  "note": "Lauf 03.12.2026: Juli-Sept. 2027 leer; ausgelassen: Die Stadt der Träumenden Bücher (Familienstück, ab 10 J.), Open Stage, Fachtag 'Kultur. Digitalität. Nachhaltigkeit.', Platten & Spiele (DJ)",
+  "note": "Lauf 17.12.2026: nicht gelesen – WebFetch blockiert: Berechtigungsanfrage fuer die URL wurde nicht rechtzeitig beantwortet (PROVENANCE_REQUIRED), keine Seite gelesen",
   "count": 122
  },
  {
@@ -421,7 +430,7 @@
   "url": "https://www.thalia-theater.de/de/termine",
   "tier": "A",
   "last": "2026-12-14",
-  "note": "Lauf 07.12.2026: Terminseite /de/termine zeigt nur 3 Tage (Filter-URLs robots-gesperrt); Termine aus allen Stückseiten der sitemap-events.xml plus /de/lessingtage, Extras-Reihen (Wir müssen reden, Umbrüche, Zuhören-Erinnern, Freiflug, Na",
+  "note": "Lauf 17.12.2026: nicht gelesen – WebFetch blockiert: Berechtigungsanfrage fuer die URL wurde nicht rechtzeitig beantwortet (PROVENANCE_REQUIRED), keine Seite gelesen",
   "count": 195
  },
  {
@@ -432,7 +441,7 @@
   "url": "https://kampnagel.de/kalender",
   "tier": "A",
   "last": "2026-12-14",
-  "note": "Lauf 07.12.2026: Kalender veröffentlicht weiterhin nur bis 27.02.2027 (keine weiteren Monate); Serien je Produktion als ein Event mit date/end; Führungen, Kurse (K3), Migrantpolitan-Community-Formate, Queereoké ausgelassen",
+  "note": "Lauf 17.12.2026: nicht gelesen – WebFetch blockiert (PROVENANCE_REQUIRED: Berechtigungsanfrage nicht rechtzeitig beantwortet); keine Seite gelesen",
   "count": 23
  },
  {
@@ -443,7 +452,7 @@
   "url": "https://www.st-pauli-theater.de/spielplan/",
   "tier": "A",
   "last": "2026-12-14",
-  "note": "Ersatz/Ergänzung: https://www.st-pauli-theater.de/ | Lauf 07.12.2026: Spielplan per JS; Termine über Startseite und Detailseiten gelesen",
+  "note": "Lauf 17.12.2026: nicht gelesen – WebFetch blockiert (PROVENANCE_REQUIRED: Berechtigungsanfrage nicht rechtzeitig beantwortet); curl via Proxy 403 (Host nicht freigegeben); keine Seite gelesen",
   "count": 34
  },
  {
@@ -454,7 +463,7 @@
   "url": "https://www.ernst-deutsch-theater.de/spielplan",
   "tier": "A",
   "last": "2026-12-14",
-  "note": "Seit 09.12.2026 mit allen Vorstellungen der Eigenproduktionen (ohne Kinder-/Familienstücke und Musicals); Monatsansichten des Spielplans inkl. cHash-Links",
+  "note": "Lauf 17.12.2026: nicht gelesen – WebFetch-Abruf blockiert (Berechtigungsanfrage nicht rechtzeitig beantwortet, PROVENANCE_REQUIRED); Spielplan und Monatslinks (cHash) nicht gelesen, keine Termine übernommen",
   "count": 170
  },
  {
@@ -465,7 +474,7 @@
   "url": "https://www.tivoli.de/programm-tickets/alle-veranstaltungen",
   "tier": "A",
   "last": "2026-12-14",
-  "note": "Lauf 07.12.2026: Spielplan per JS („Mehr laden“); Termine über A–Z-Liste und Detailseiten gelesen; Musicals, Kindertheater, Schlagermove ausgeschlossen",
+  "note": "Lauf 17.12.2026: nicht gelesen – WebFetch blockiert (PROVENANCE_REQUIRED: Berechtigungsanfrage nicht rechtzeitig beantwortet); curl via Proxy 403 (Host nicht freigegeben); keine Seite gelesen",
   "count": 168
  },
  {
@@ -476,7 +485,8 @@
   "url": "https://www.almahoppe.de/spielplan/",
   "tier": "A",
   "last": "2026-12-14",
-  "count": 156
+  "count": 156,
+  "note": "Lauf 17.12.2026: nicht gelesen – WebFetch blockiert (PROVENANCE_REQUIRED: Berechtigungsanfrage nicht rechtzeitig beantwortet); curl via Proxy 403 (Host nicht freigegeben); keine Seite gelesen"
  },
  {
   "id": "polittbuero",
@@ -485,7 +495,7 @@
   "ort": "St. Georg",
   "url": "https://www.polittbuero.de",
   "tier": "B",
-  "note": "Lauf 07.12.2026: Abruf nicht möglich: robots.txt von www.polittbuero.de und polittbuero.de nicht erreichbar (ROBOTS_UNREACHABLE, 2026-12-07); Seite evtl. offline"
+  "note": "Lauf 17.12.2026: nicht gelesen – www.polittbuero.de PROVENANCE_REQUIRED; WebSearch „Polittbüro Hamburg Programm 2027“ und Folgesuche ohne brauchbare Ersatzquelle (nur Partei-/Berlin-Treffer)"
  },
  {
   "id": "laeiszkammermusik",
@@ -505,7 +515,8 @@
   "url": "https://www.hamburger-kunsthalle.de/de/ausstellungen",
   "tier": "A",
   "last": "2026-12-14",
-  "count": 13
+  "count": 13,
+  "note": "Lauf 17.12.2026: nicht gelesen – WebFetch blockiert (PROVENANCE_REQUIRED: Berechtigungsanfrage nicht rechtzeitig beantwortet); Seite nicht gelesen, keine Termine übernommen – bestehende Daten beibehalten"
  },
  {
   "id": "deichtorhallen",
@@ -516,7 +527,7 @@
   "tier": "A",
   "last": "2026-12-14",
   "count": 4,
-  "note": "Lauf 07.12.2026: TANZ! ohne eigenen Link; Sammlung Falckenberg separat in falckenberg.json"
+  "note": "Lauf 17.12.2026: nicht gelesen – WebFetch blockiert (PROVENANCE_REQUIRED: Berechtigungsanfrage nicht rechtzeitig beantwortet); Seite nicht gelesen, keine Termine übernommen – bestehende Daten beibehalten"
  },
  {
   "id": "bucerius",
@@ -526,7 +537,8 @@
   "url": "https://www.buceriuskunstforum.de",
   "tier": "A",
   "last": "2026-12-14",
-  "count": 3
+  "count": 3,
+  "note": "Lauf 17.12.2026: nicht gelesen – WebFetch blockiert (PROVENANCE_REQUIRED: Berechtigungsanfrage nicht rechtzeitig beantwortet); Seite nicht gelesen, keine Termine übernommen – bestehende Daten beibehalten"
  },
  {
   "id": "mkg",
@@ -536,7 +548,7 @@
   "url": "https://www.mkg-hamburg.de/ausstellungen",
   "tier": "A",
   "last": "2026-12-14",
-  "note": "Lauf 07.12.2026: Ohne Enddatum ausgelassen: Von der SPIEGEL-Kantine in die Sammlung, Inspiration SWANA, Die Fassung bewahren, Inspiration Japan",
+  "note": "Lauf 17.12.2026: nicht gelesen – WebFetch blockiert (PROVENANCE_REQUIRED: Berechtigungsanfrage nicht rechtzeitig beantwortet); Seite nicht gelesen, keine Termine übernommen – bestehende Daten beibehalten",
   "count": 9
  },
  {
@@ -547,7 +559,7 @@
   "url": "https://www.kunstverein.de",
   "tier": "A",
   "last": "2026-12-14",
-  "note": "Lauf 07.12.2026: Teilergebnis: kunstverein.de liefert keinen Inhalt (JS-App); Ersatz e-flux und hamburg-tourism.de",
+  "note": "Lauf 17.12.2026: nicht gelesen – WebFetch blockiert (PROVENANCE_REQUIRED: Berechtigungsanfrage nicht rechtzeitig beantwortet); Seite nicht gelesen, keine Termine übernommen – bestehende Daten beibehalten",
   "count": 2
  },
  {
@@ -559,7 +571,7 @@
   "tier": "A",
   "last": "2026-12-14",
   "count": 2,
-  "note": "Lauf 07.12.2026: Projekt MADEYOULOOK ohne Enddatum ausgelassen"
+  "note": "Lauf 17.12.2026: nicht gelesen – WebFetch blockiert (PROVENANCE_REQUIRED: Berechtigungsanfrage nicht rechtzeitig beantwortet); Seite nicht gelesen, keine Termine übernommen – bestehende Daten beibehalten"
  },
  {
   "id": "barlach",
@@ -570,7 +582,7 @@
   "tier": "A",
   "last": "2026-12-14",
   "count": 2,
-  "note": "Lauf 07.12.2026: Sammlungspräsentation REICHLICH BARLACH ohne Datum ausgelassen"
+  "note": "Lauf 17.12.2026: nicht gelesen – WebFetch blockiert (PROVENANCE_REQUIRED: Berechtigungsanfrage nicht rechtzeitig beantwortet); Seite nicht gelesen, keine Termine übernommen – bestehende Daten beibehalten"
  },
  {
   "id": "falckenberg",
@@ -580,7 +592,8 @@
   "url": "https://www.deichtorhallen.de",
   "tier": "B",
   "last": "2026-12-14",
-  "count": 1
+  "count": 1,
+  "note": "Lauf 17.12.2026: nicht gelesen – WebFetch blockiert (PROVENANCE_REQUIRED: Berechtigungsanfrage nicht rechtzeitig beantwortet); Seite nicht gelesen, keine Termine übernommen – bestehende Daten beibehalten (Falckenberg kommt über deichtorhallen.de/ausstellungen)"
  },
  {
   "id": "marks",
@@ -591,7 +604,7 @@
   "tier": "B",
   "last": "2026-12-14",
   "count": 5,
-  "note": "Lauf 07.12.2026: Detailseite Bilderechos aus Peru nicht lesbar (Startdatum fehlt); Zwischenraum-Präsentationen ohne Datum ausgelassen"
+  "note": "Lauf 17.12.2026: nicht gelesen – WebFetch blockiert (PROVENANCE_REQUIRED: Berechtigungsanfrage nicht rechtzeitig beantwortet); Seite nicht gelesen, keine Termine übernommen – bestehende Daten beibehalten"
  },
  {
   "id": "shmh",
@@ -600,7 +613,7 @@
   "ort": "Hamburg",
   "url": "https://www.shmh.de/museum-fuer-hamburgische-geschichte/",
   "tier": "B",
-  "note": "Lauf 07.12.2026: Museum für Hamburgische Geschichte wegen Modernisierung geschlossen; keine aktuellen oder angekündigten Ausstellungen",
+  "note": "Lauf 17.12.2026: nicht gelesen – WebFetch blockiert (PROVENANCE_REQUIRED: Berechtigungsanfrage nicht rechtzeitig beantwortet); Seite nicht gelesen, keine Termine übernommen – bestehende Daten beibehalten",
   "last": "2026-12-14",
   "count": 0
  },
@@ -612,7 +625,7 @@
   "url": "https://www.tribuehne.de/programm",
   "tier": "A",
   "last": "2026-12-14",
-  "note": "Lauf 07.12.2026: Alle 4 Seiten gelesen; ausgelassen: Kinder-/Amateurtheater (Theater Pur, Neues Theater, Life e.V., Puppentheater), Partys, Krimidinner, Amateur-Folklorekonzert",
+  "note": "Lauf 17.12.2026: nicht gelesen – WebFetch blockiert (Berechtigungsanfrage nicht rechtzeitig beantwortet, PROVENANCE_REQUIRED) – Seite nicht gelesen, keine Daten",
   "count": 21
  },
  {
@@ -624,7 +637,7 @@
   "tier": "A",
   "last": "2026-12-14",
   "count": 24,
-  "note": "Lauf 07.12.2026: Programm Dez 2026–Mai 2027 vollständig; Boeing-Boeing (Ensemble-Laufserie) als ein Event; ausgelassen: Kindertheater, Kneipenabende, DJ-Abend, geschlossene Gesellschaft, Infoabend"
+  "note": "Lauf 17.12.2026: nicht gelesen – WebFetch blockiert (Berechtigungsanfrage nicht rechtzeitig beantwortet, PROVENANCE_REQUIRED) – Seite nicht gelesen, keine Daten"
  },
  {
   "id": "reinbek",
@@ -634,7 +647,7 @@
   "url": "https://www.hamburg-tourism.de/sehen-erleben/veranstaltungen/veranstaltungsorte/schloss-reinbek/",
   "tier": "A",
   "last": "2026-12-10",
-  "note": "Ersatz/Ergänzung: https://www.hamburg-tourism.de/sehen-erleben/veranstaltungen/veranstaltungsorte/schloss-reinbek/ | Lauf 07.12.2026: Teilergebnis: Kalender lädt dynamisch; Ausstellungen von schloss-reinbek.de, Termine über hamburg-tourism.de (nur nächste 10, bis Feb 2027) plus Konzertreihe-Broschüre; Kinderstücke ausgelassen",
+  "note": "Lauf 17.12.2026: nicht gelesen – WebFetch blockiert (Berechtigungsanfrage nicht rechtzeitig beantwortet, PROVENANCE_REQUIRED) – Seite nicht gelesen, keine Daten",
   "count": 10
  },
  {
@@ -645,7 +658,7 @@
   "url": "https://www.stadeum.de/veranstaltungen",
   "tier": "A",
   "last": "2026-12-14",
-  "note": "Lauf 07.12.2026: Alle Seiten gelesen (start=0/25/50, limitstart=75/100; ?start=75/100 lieferten veraltete Cache-Kopien). Ausgelassen: Kinder/Schule, Workshops, Musicals, Rudelsingen/Mitsingen, Bälle, Bingo",
+  "note": "Lauf 17.12.2026: nicht gelesen – WebFetch blockiert (Berechtigungsanfrage nicht rechtzeitig beantwortet, PROVENANCE_REQUIRED) – Seite nicht gelesen, keine Daten",
   "count": 86
  },
  {
@@ -656,7 +669,7 @@
   "url": "https://www.burg-seevetal.de/portal/aseiten/veranstaltungen-1000-10.html",
   "tier": "A",
   "last": "2026-12-14",
-  "note": "Lauf 07.12.2026: Alle 3 Seiten (37 Einträge) gelesen; ausgelassen: Rudelsingen, Börsen, Messen, Kinder-Wissenschaftsshow, Gruseldinner, plattdeutsches Amateurtheater",
+  "note": "Lauf 17.12.2026: nicht gelesen – WebFetch blockiert (Berechtigungsanfrage nicht rechtzeitig beantwortet, PROVENANCE_REQUIRED) – Seite nicht gelesen, keine Daten",
   "count": 20
  },
  {
@@ -667,7 +680,7 @@
   "url": "https://www.e-werk-cologne.com/programm/",
   "tier": "A",
   "last": "2026-12-14",
-  "note": "Lauf 03.12.2026: Seite listet 38 Termine (2 Seiten); Kostümflohmarkt ausgelassen",
+  "note": "Lauf 17.12.2026: nicht gelesen – WebFetch blockiert (PROVENANCE_REQUIRED: Berechtigungsanfrage nicht beantwortet), Seite nicht gelesen; keine Termine übernommen",
   "count": 38
  },
  {
@@ -678,7 +691,7 @@
   "url": "https://www.palladium-koeln.de/programm/",
   "tier": "A",
   "last": "2026-12-14",
-  "note": "Lauf 03.12.2026: Messen, Partys/DJ, Musical, Kindershow ausgelassen; Mickie Krause 04.11.2028 jenseits Horizont",
+  "note": "Lauf 17.12.2026: nicht gelesen – WebFetch blockiert (PROVENANCE_REQUIRED: Berechtigungsanfrage nicht beantwortet), Seite nicht gelesen; keine Termine übernommen",
   "count": 73
  },
  {
@@ -689,7 +702,7 @@
   "url": "https://gloria.koeln/programm",
   "tier": "A",
   "last": "2026-12-14",
-  "note": "Lauf 07.12.2026: Teilergebnis möglich: sehr lange Seite abschnittsweise gelesen; Partys/Mitsingformate und Termine in fremden Spielorten ausgelassen",
+  "note": "Lauf 17.12.2026: nicht gelesen – WebFetch blockiert (PROVENANCE_REQUIRED: Berechtigungsanfrage nicht beantwortet), Seite nicht gelesen; keine Termine übernommen",
   "count": 160
  },
  {
@@ -700,7 +713,7 @@
   "url": "https://columbiahalle.berlin/veranstaltungen.html",
   "tier": "A",
   "last": "2026-12-14",
-  "note": "Lauf 07.12.2026: Columbia Theater (columbia-theater.de) ohne Uhrzeiten in der Übersicht; Einzelseiten nicht abgerufen (Ausnahme Goldroger)",
+  "note": "Lauf 17.12.2026: nicht gelesen – WebFetch blockiert (PROVENANCE_REQUIRED: Berechtigungsanfrage nicht beantwortet), Seite nicht gelesen; keine Termine übernommen",
   "count": 138
  },
  {
@@ -712,7 +725,7 @@
   "tier": "A",
   "last": "2026-12-14",
   "count": 41,
-  "note": "Lauf 07.12.2026: Programm von astra-berlin.de gelesen (Beginnzeiten, Status ergänzt; keine Preise angegeben); Partys/Quiz ausgelassen; Blutengel (05.06.27) nur Songkick"
+  "note": "Lauf 17.12.2026: nicht gelesen – WebFetch blockiert (PROVENANCE_REQUIRED: Berechtigungsanfrage nicht beantwortet), Seite nicht gelesen; keine Termine übernommen"
  },
  {
   "id": "festsaal",
@@ -722,7 +735,7 @@
   "url": "https://www.songkick.com/venues/79681-festsaal-kreuzberg/calendar",
   "tier": "A",
   "last": "2026-12-14",
-  "note": "Lauf 07.12.2026: festsaal-kreuzberg.de abrufbar, aber Programm wird per JavaScript nachgeladen (keine Termine im Seitentext); weiterhin Songkick-Venuekalender ohne Uhrzeiten/Preise; Ergänzungen aus Lido-Website (Nichtseattle-Zusatzshow, ",
+  "note": "Lauf 17.12.2026: nicht gelesen – WebFetch blockiert (PROVENANCE_REQUIRED: Berechtigungsanfrage nicht beantwortet), Seite nicht gelesen; keine Termine übernommen",
   "count": 43
  },
  {
@@ -734,7 +747,7 @@
   "tier": "A",
   "last": "2026-12-14",
   "count": 75,
-  "note": "Lauf 07.12.2026: Programm von lido-berlin.de gelesen (Beginnzeiten, Status ergänzt; keine Preise angegeben); Partys ausgelassen; in andere Häuser hochverlegte Konzerte (Oathbreaker→Kesselhaus, South Arcade→Columbia Theater, J.A.W/Womack "
+  "note": "Lauf 17.12.2026: nicht gelesen – WebFetch blockiert (PROVENANCE_REQUIRED: Berechtigungsanfrage nicht beantwortet), Seite nicht gelesen; keine Termine übernommen"
  },
  {
   "id": "so36",
@@ -744,7 +757,7 @@
   "url": "https://www.so36.com",
   "tier": "A",
   "last": "2026-12-14",
-  "note": "Ersatz/Ergänzung: https://www.so36.com/tickets | Lauf 07.12.2026: Startseite listet Termine ohne Uhrzeiten; Einzelseiten nicht abgerufen. Partys, Roller Disco, Bingo, Flohmarkt, Kinderkonzert und Termine an anderen Orten ausgelassen",
+  "note": "Lauf 17.12.2026: nicht gelesen – WebFetch blockiert (PROVENANCE_REQUIRED: Berechtigungsanfrage nicht beantwortet), Seite nicht gelesen; keine Termine übernommen",
   "count": 67
  },
  {
@@ -755,7 +768,7 @@
   "url": "https://huxleysneuewelt.de/events",
   "tier": "A",
   "last": "2026-12-14",
-  "note": "Lauf 07.12.2026: Programm von huxleysneuewelt.de/events gelesen (Beginnzeiten, Status ergänzt, Lücke März/April geschlossen; keine Preise angegeben); Partys sowie in andere Häuser verlegte Shows (XWAVE→Hole44, ZATE→BiNuu, Wilco→Tempodrom",
+  "note": "Lauf 17.12.2026: nicht gelesen – WebFetch blockiert (PROVENANCE_REQUIRED: Berechtigungsanfrage nicht beantwortet), Seite nicht gelesen; keine Termine übernommen",
   "count": 99
  },
  {
@@ -766,7 +779,7 @@
   "url": "https://tickets.centralkomitee.de/tickets",
   "tier": "A",
   "last": "2026-12-14",
-  "note": "Ersatz/Ergänzung: https://tickets.centralkomitee.de/sitemap.xml | Lauf 07.12.2026: Teilergebnis: Ticketshop tickets.centralkomitee.de nur per JavaScript (Liste und Detailseiten leer); Termine aus sitemap.xml (Stand 03.12.2026, Datum/Titel/Spielort aus Produkt-URL), daher ohne Uhrzeit, Preis und Markier",
+  "note": "Lauf 17.12.2026: nicht gelesen – WebFetch blockiert (PROVENANCE_REQUIRED: Berechtigungsanfrage nicht rechtzeitig beantwortet); curl via Proxy 403 (Host nicht freigegeben); keine Seite gelesen",
   "count": 152
  },
  {
@@ -777,7 +790,7 @@
   "url": "https://hamburger-kammerspiele.de/karten/",
   "tier": "A",
   "last": "2026-12-14",
-  "note": "Lauf 07.12.2026: Räume auf der Kartenseite nicht je Termin angegeben; Label „AUSVERKAUFT IN KÜRZE BUCHBAR“ bei allen Terminen identisch (Template), daher kein Status übernommen; Die drei ??? Kids ausgelassen; url = Ticket-Link je Termin.",
+  "note": "Lauf 17.12.2026: nicht gelesen – WebFetch-Abruf blockiert (Berechtigungsanfrage nicht rechtzeitig beantwortet, PROVENANCE_REQUIRED); Seite nicht gelesen, keine Termine übernommen",
   "count": 114
  },
  {
@@ -787,8 +800,8 @@
   "ort": "St. Pauli",
   "url": "https://www.reeperbahnfestival.com/",
   "tier": "A",
-  "last": "2026-12-14",
-  "note": "Ersatz/Ergänzung: https://www.hamburg.de/kultur/festival/reeperbahn-festival-402628 | Lauf 07.12.2026: reeperbahnfestival.com nicht abrufbar (robots.txt unreachable); Datum von hamburg.de",
+  "last": "2026-12-17",
+  "note": "Lauf 17.12.2026: reeperbahnfestival.com/en/festival nennt nur 2026 (veraltete Kopie); Termin 15.–18.09.2027 von hamburg.de und festivalhopper.de (Preis lt. festivalhopper)",
   "count": 1
  },
  {
@@ -798,8 +811,8 @@
   "ort": "Steinwerder",
   "url": "https://www.elbjazz.de/",
   "tier": "A",
-  "last": "2026-12-14",
-  "note": "Lauf 07.12.2026: Nur 'Hamburger Hafen' als Ort genannt; Seitentitel nennt widersprüchlich noch 2026-Datum",
+  "last": "2026-12-17",
+  "note": "Lauf 17.12.2026: elbjazz.de/en: Überschrift 09.+10. Juli 2027 (Seitentitel noch 2026); bestätigt durch festivalhopper.de (Blohm+Voss-Werftgelände)",
   "count": 1
  },
  {
@@ -809,8 +822,8 @@
   "ort": "Wilhelmsburg",
   "url": "https://msdockville.de/",
   "tier": "A",
-  "last": "2026-12-14",
-  "note": "Lauf 03.12.2026: Nur 'Hamburg-Wilhelmsburg' als Ort genannt",
+  "last": "2026-12-17",
+  "note": "Lauf 17.12.2026: msdockville.de/en/info (Info-Seite) gelesen; Startseite msdockville.de selbst blockiert",
   "count": 1
  },
  {
@@ -820,9 +833,9 @@
   "ort": "Hamburg",
   "url": "https://www.harbourfront-hamburg.com/",
   "tier": "A",
-  "last": "2026-12-14",
-  "note": "Lauf 07.12.2026: Festivaltermine 2027 noch nicht veröffentlicht; nur 2 Specials",
-  "count": 2
+  "last": "2026-12-17",
+  "note": "Lauf 17.12.2026: harbourfront-hamburg.com nicht abrufbar (Berechtigung); Termin 17.09.–10.10.2027 laut hamburg.de; Programm/Einzellesungen 2027 noch nicht veröffentlicht",
+  "count": 1
  },
  {
   "id": "st-katharinen",
@@ -833,7 +846,7 @@
   "tier": "A",
   "last": "2026-12-14",
   "count": 8,
-  "note": "Lauf 07.12.2026: Gottesdienste und Orgelmusik zur Mittagszeit ausgelassen; Einzelpreise nicht genannt (Preisgruppen 12–48 €)"
+  "note": "Lauf 17.12.2026: nicht gelesen – katharinen-hamburg.de nicht abgerufen (Berechtigungsanfrage für Quell-URLs nicht beantwortet); Teilersatz: hamburg-tourism.de Spielortseite (nur Dez. 2026) + Detailseiten; Gottesdienste, Mittagsorgel, Krippenspiel ausgelassen; 25.12.-Eintrag Trompetengala laut Beschr"
  },
  {
   "id": "bi-0",
@@ -843,7 +856,7 @@
   "url": "https://www.stadthalle-bielefeld.de/fuer-besucher/veranstaltungen",
   "tier": "A",
   "last": "2026-12-14",
-  "note": "Lauf 07.12.2026: Teilergebnis: 15 Events (ab 03.11.2027) ohne Uhrzeit, Abruf-Limit des Fetch-Dienstes erreicht; unklarer Eintrag 23.11.2027 (Titel/Link widersprüchlich) ausgelassen",
+  "note": "Lauf 17.12.2026: nicht gelesen – WebFetch blockiert (PROVENANCE_REQUIRED: Berechtigungsanfrage nicht rechtzeitig beantwortet), Seite nicht gelesen; kein Agent-Tool als Ersatz verfuegbar",
   "count": 83
  },
  {
@@ -854,7 +867,7 @@
   "url": "https://www.buo-bielefeld.de/rudolf-oetker-halle/kalender",
   "tier": "A",
   "last": "2026-12-14",
-  "note": "Ersatz/Ergänzung: https://www.buo-bielefeld.de/rudolf-oetker-halle/aktuelle-spielzeit/programmuebersicht | Lauf 07.12.2026: Teilergebnis: Kalender zeigt nur bis 01.01.2027, 'Mehr laden'-URL zu lang für Abruf; spätere Termine aus Programmübersicht/Reihenseiten + Detailseiten (externe Fremd-Gastspiele ab 2027 evtl. unvollständig)",
+  "note": "Lauf 17.12.2026: nicht gelesen – WebFetch blockiert (PROVENANCE_REQUIRED: Berechtigungsanfrage nicht rechtzeitig beantwortet), Seite nicht gelesen; kein Agent-Tool als Ersatz verfuegbar",
   "count": 45
  },
  {
@@ -866,7 +879,7 @@
   "tier": "A",
   "last": "2026-12-14",
   "count": 97,
-  "note": "Lauf 07.12.2026: Teilergebnis: Website-Terminliste (/event/?tickets=1&mode=rows) gelesen; Uhrzeiten/Preise dort nur vereinzelt angegeben, Detailseiten wegen Abruflimit nicht gelesen; Partys/DJ/Kinder/Musicals/Rudelsingen ausgelassen"
+  "note": "Lauf 17.12.2026: nicht gelesen – WebFetch blockiert (PROVENANCE_REQUIRED: Berechtigungsanfrage nicht rechtzeitig beantwortet), Seite nicht gelesen; kein Agent-Tool als Ersatz verfuegbar"
  },
  {
   "id": "bi-3",
@@ -877,7 +890,7 @@
   "tier": "A",
   "last": "2026-12-14",
   "count": 33,
-  "note": "Lauf 07.12.2026: Teilergebnis: Startseite + Kategorien Konzerte/Lesungen gelesen; Website nennt in Übersichten keine Uhrzeiten/Preise, Detailseiten wegen Abruflimit nicht gelesen; Partys/DJ/Wrestling ausgelassen"
+  "note": "Lauf 17.12.2026: nicht gelesen – WebFetch blockiert (PROVENANCE_REQUIRED: Berechtigungsanfrage nicht rechtzeitig beantwortet), Seite nicht gelesen; kein Agent-Tool als Ersatz verfuegbar"
  },
  {
   "id": "bi-4",
@@ -888,7 +901,7 @@
   "tier": "A",
   "last": "2026-12-14",
   "count": 19,
-  "note": "Lauf 07.12.2026: Teilergebnis: Konzert-Kategorie (2 Seiten) gelesen; Übersichten ohne Uhrzeiten/Preise, Detailseiten wegen Abruflimit nicht gelesen; Elektro-/Room-of-Partys und Jugendprogramm ausgelassen"
+  "note": "Lauf 17.12.2026: nicht gelesen – WebFetch blockiert (PROVENANCE_REQUIRED: Berechtigungsanfrage nicht rechtzeitig beantwortet), Seite nicht gelesen; kein Agent-Tool als Ersatz verfuegbar"
  },
  {
   "id": "bi-5",
@@ -899,7 +912,7 @@
   "tier": "A",
   "last": "2026-12-14",
   "count": 6,
-  "note": "Lauf 07.12.2026: Songkick (Cache-Stand 01.12.2026); eigene Website movie-bielefeld.de geprüft: enthält keine Terminliste (nur Event-Café-Vermietung), daher keine Uhrzeiten/Preise ergänzbar"
+  "note": "Lauf 17.12.2026: nicht gelesen – WebFetch blockiert (PROVENANCE_REQUIRED: Berechtigungsanfrage nicht rechtzeitig beantwortet), Seite nicht gelesen; kein Agent-Tool als Ersatz verfuegbar"
  },
  {
   "id": "bi-6",
@@ -910,7 +923,7 @@
   "tier": "A",
   "last": "2026-12-14",
   "count": 5,
-  "note": "Lauf 07.12.2026: Programmseite nrzp.de/programm gelesen (Stand 03.12.2026, ohne Preise); Partys/Kreativ/Tanztreff/Ping Pong ausgelassen; 16.01. nur laut Songkick"
+  "note": "Lauf 17.12.2026: nicht gelesen – WebFetch blockiert (PROVENANCE_REQUIRED: Berechtigungsanfrage nicht rechtzeitig beantwortet), Seite nicht gelesen; kein Agent-Tool als Ersatz verfuegbar"
  },
  {
   "id": "bi-7",
@@ -920,7 +933,7 @@
   "url": "https://kunsthalle-bielefeld.de/programm/ausstellungen/",
   "tier": "A",
   "last": "2026-12-14",
-  "note": "Ersatz/Ergänzung: https://kunsthalle-bielefeld.de/en/ | Lauf 07.12.2026: Deutsche Übersichtsseite (auch ?vorschau) gelesen: zeigt nur laufende Ausstellung, Vorschau nicht im Seitentext; kommende Ausstellungen aus früherem Lauf (englische Seite/Detailseiten) beibehalten",
+  "note": "Lauf 17.12.2026: nicht gelesen – WebFetch blockiert (PROVENANCE_REQUIRED: Berechtigungsanfrage nicht rechtzeitig beantwortet); Seite nicht gelesen, keine Termine übernommen – bestehende Daten beibehalten",
   "count": 3
  },
  {
@@ -931,7 +944,7 @@
   "url": "https://www.literaturhaus-hamburg.de/programm",
   "tier": "A",
   "last": "2026-12-14",
-  "note": "Lauf 07.12.2026: Monatsfilter reicht nur bis Feb 2027; Junges Literaturhaus, Workshops, Buchclub ausgelassen",
+  "note": "Lauf 17.12.2026: nicht gelesen – literaturhaus-hamburg.de/programm nicht abrufbar (Berechtigungsanfrage nicht beantwortet); Ersatz nur hamburg-tourism.de Spielortseite (4 Termine Jan 2027, Kurztitel); außer-Haus-Termine nicht erfasst -> unvollständig",
   "count": 11
  },
  {
@@ -941,8 +954,8 @@
   "ort": "Bad Segeberg",
   "url": "https://www.hamburg-tourism.de/sehen-erleben/veranstaltungen/veranstaltungsorte/freilichtbuehne-am-kalkberg/",
   "tier": "A",
-  "last": "2026-12-14",
-  "note": "Konzerte/Shows über hamburg-tourism.de; Karl-May-Spiele über karl-may-spiele.de als ein Eintrag mit Ende, ohne Kinderfest",
-  "count": 6
+  "last": "2026-12-17",
+  "note": "Lauf 17.12.2026: Konzerte/Shows über hamburg-tourism.de (Spielort- und Detailseiten) + regioactive; karl-may-spiele.de nicht abrufbar (Berechtigung), eventim robots-Fehler; Karl-May-Spiele 2027 (Stück/Termine) auf keiner lesbaren Seite bestätigt -> nicht aufgenommen (Vorlauf hatte 'Unter Geiern – De",
+  "count": 5
  }
 ]

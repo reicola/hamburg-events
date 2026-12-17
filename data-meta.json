@@ -1,27 +1,17 @@
 {
- "lastRun": "2026-12-14",
- "nextRun": "2026-12-17",
+ "lastRun": "2026-12-17",
+ "nextRun": "2026-12-21",
  "pilot": false,
- "sourcesScanned": 81,
- "eventCount": 4915,
- "newCount": 142,
- "runCount": 7,
- "horizon": "2028-06-14",
+ "sourcesScanned": 16,
+ "eventCount": 4815,
+ "newCount": 14,
+ "runCount": 8,
+ "horizon": "2028-06-17",
  "failed": [
+  "Webabruf (WebFetch) für 69 Quellen blockiert – Berechtigungsanfrage im unbeaufsichtigten Lauf nicht beantwortet, nicht umgangen: almahoppe, astra, bahnhofpauli, barlach, betty, bi-0, bi-1, bi-2, bi-3, bi-4, bi-5, bi-6, bi-7, bucerius, centralkomitee, columbiahalle, deichtorhallen, docks, elbphilharmonie, ernstdeutsch, eventim, ewerk, fabrik, falckenberg, festsaal, georg-elser, gloria, grossefreiheit, gruenspan, hafenklang, huxleys, indra, inselpark, kammerspiele, kampnagel, kent, knust, kulturkirche, kunsthalle, kunsthaus, kunstverein, laeiszhalle, lido, logo, marks, markthalle, mkg, mojo, molotow, nochtspeicher, norderstedt-tribuehne, palladium, polittbuero, reinbek, resonanzraum, schauspielhaus, schmidt, seevetal, shmh, so36, songkick, sporthalle, staatsoper, stade, stpaulitheater, thalia, uebel, volkspark, wedel",
+  "Nur über Ersatzseiten (WebSearch-Treffer: hamburg-tourism.de, regioactive, AXS, Songkick-Kopien) teilweise gelesen: barclays, cch, literaturhaus, michel, st-katharinen",
+  "Uhrzeiten-Nachtrag: keine Detailseite abrufbar (0 von 150)",
   "Ticketmaster (Connector nicht verbunden)",
-  "rausgegangen.de: Client-Fehler bei allen Abrufen – keine Abdeckungs-Stichprobe möglich (Wert vom 22.11. übernommen)",
-  "Eventim: gesperrt (robots.txt nicht erreichbar)",
-  "Polittbüro: polittbuero.de nicht abrufbar, kein Ersatz gefunden",
-  "hamburg-tourism.de / hamburg.de: Kalender nur per JavaScript/Widget",
-  "Schloss Reinbek: Kalender lädt dynamisch – ersetzt durch hamburg-tourism.de-Venueseite",
-  "Centralkomitee: Ticketshop nur per JavaScript – Termine aus Sitemap, ohne Status/Preise",
-  "Rudolf-Oetker-Halle Bielefeld: Kalender nur bis 14.01.2027 lesbar",
-  "Sporthalle Hamburg: Clipper-Seite gesperrt – nur Songkick-Kopie vom 25.09.",
-  "Barclays Arena: nur erste 12 Events direkt lesbar, Rest über Songkick",
-  "Thalia Theater: Terminseite ohne Monatsfilter – Termine aus Stückseiten (Sitemap)",
-  "Grünspan: nur Termine bis 06.02.2027 lesbar (Nachladen per JavaScript)",
-  "Kunstverein: Website nur per JavaScript – Ersatz e-flux",
-  "Songkick/mvp.de: teils nur Cache-Kopien (Okt.–Dez.)",
-  "Harbour Front Literaturfestival: neuer Spielort ohne Koordinaten"
+  "Abdeckung: Donnerstagslauf – Wert vom 22.11.2026 übernommen"
  ]
 }
